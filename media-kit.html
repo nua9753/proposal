@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>مدیا کیت همکاری نمناک</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=Lalezar&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tezt-cloud.css?v=media-kit-1">
+  <link rel="stylesheet" href="assets/css/joint-placement.css?v=media-kit-1">
+  <link rel="stylesheet" href="assets/css/media-kit.css?v=media-kit-package-layouts-32">
+</head>
+<body class="joint-proposal media-kit landscape-mode classic-mode">
+  <header class="topbar">
+    <div class="brand"><span class="dot"></span> مدیا کیت همکاری <small id="brandSub">· نمناک × برند شما</small></div>
+    <div class="tabs">
+      <button type="button" class="tab active" data-tab="show">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="5" width="16" height="14" rx="1.5"/><path d="M8 9h8M8 13h8"/></svg>
+        پیش‌نمایش
+      </button>
+      <button type="button" class="tab" data-tab="admin">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 15a3 3 0 100-6 3 3 0 000 6z"/><path d="M19.4 13a7 7 0 000-2l2-1.6-2-3.4-2.4 1a7 7 0 00-1.7-1L14.5 2h-5l-.3 3a7 7 0 00-1.7 1l-2.4-1-2 3.4L3 11a7 7 0 000 2l-2 1.6 2 3.4 2.4-1a7 7 0 001.7 1l.3 3h5l.3-3a7 7 0 001.7-1l2.4 1 2-3.4z"/></svg>
+        پنل ادمین
+      </button>
+    </div>
+  </header>
+
+  <div class="stage-wrap">
+    <section class="view active" id="showView">
+      <div class="showbar">
+        <span>پیش‌نمایش مدیا کیت — برای دیدن صفحه بعد اسکرول کن</span>
+        <button type="button" class="show-html" id="exportCustomer">فایل HTML مشتری</button>
+        <button type="button" class="show-print" id="printProposal">خروجی PDF کامل</button>
+      </div>
+      <main id="showStage3" aria-label="صفحات مدیا کیت">
+        <div class="page-slot" data-slot="cover"><div class="page-cap">صفحه ۱ — پیشنهاد همکاری</div></div>
+        <div class="page-slot" data-slot="placement"><div class="page-cap">صفحه ۲ — جایگاه پیشنهادی</div></div>
+        <div class="page-slot" data-slot="stats"><div class="page-cap">صفحه ۳ — چرا نمناک</div></div>
+        <div class="page-slot" data-slot="packages"><div class="page-cap">صفحه ۴ — پکیج‌های پیشنهادی</div></div>
+        <div class="page-slot" data-slot="bonuses"><div class="page-cap">صفحه ۵ — افزونه‌های تقویت کمپین</div></div>
+        <div class="page-slot" data-slot="closing"><div class="page-cap">صفحه ۶ — شروع همکاری</div></div>
+      </main>
+    </section>
+
+    <section class="view" id="adminView">
+      <aside class="controls">
+        <div class="editsel">
+          <div class="seg" id="editSeg">
+            <button type="button" class="on" data-page="cover">ویرایش کاور</button>
+            <button type="button" data-page="placement">ویرایش جایگاه</button>
+            <button type="button" data-page="stats">ویرایش آمار</button>
+            <button type="button" data-page="packages">ویرایش پکیج‌ها</button>
+            <button type="button" data-page="bonuses">ویرایش افزونه‌ها</button>
+            <button type="button" data-page="closing">ویرایش پایان</button>
+          </div>
+        </div>
+        <div id="editorControls"></div>
+        <div class="saved" id="savedState">تغییرات به‌صورت خودکار ذخیره می‌شوند</div>
+      </aside>
+      <div class="preview-pane">
+        <span class="tagpv" id="previewLabel">پیش‌نمایش کاور</span>
+        <div id="previewStage"></div>
+      </div>
+    </section>
+  </div>
+
+  <input type="file" id="namnakFile" accept="image/*" hidden>
+  <input type="file" id="partnerFile" accept="image/*" hidden>
+  <input type="file" id="placementImageDesktopFile" accept="image/*" hidden>
+  <input type="file" id="placementImageMobileFile" accept="image/*" hidden>
+  <div id="printArea"></div>
+  <script src="assets/js/media-kit.js?v=media-kit-package-layouts-32"></script>
+</body>
+</html>

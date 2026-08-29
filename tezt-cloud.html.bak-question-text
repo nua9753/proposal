@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>پنل پروپوزال نمناک</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=Lalezar&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/tezt-cloud.css?v=stats-layout-redesign-37">
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand"><span class="dot"></span> پروپوزال نمناک <small id="brandSub">· در حال ویرایش</small></div>
+    <div class="tabs">
+      <button class="tab active" data-tab="show3">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="5" width="16" height="14" rx="1.5"/><path d="M8 9h8M8 13h8"/></svg>
+        نسخه پرپوزال 3</button>
+      <button class="tab" data-tab="admin">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 15a3 3 0 100-6 3 3 0 000 6z"/><path d="M19.4 13a7 7 0 000-2l2-1.6-2-3.4-2.4 1a7 7 0 00-1.7-1L14.5 2h-5l-.3 3a7 7 0 00-1.7 1l-2.4-1-2 3.4L3 11a7 7 0 000 2l-2 1.6 2 3.4 2.4-1a7 7 0 001.7 1l.3 3h5l.3-3a7 7 0 001.7-1l2.4 1 2-3.4z"/></svg>
+        پنل ادمین</button>
+    </div>
+  </div>
+
+  <div class="stage-wrap">
+    <!-- SHOW -->
+    <div class="view" id="showView">
+      <div class="showbar"><span>????????? ???????? ? ???? ???? ?????? ??? ?????? ??</span><button class="show-print" data-print-proposal="show">خروجی PDF کامل</button></div>
+      <div id="showStage">
+        <div class="page-slot" id="slotCover"><div class="page-cap">صفحه ۱ — کاور</div></div>
+        <div class="page-slot" id="slotAbout"><div class="page-cap">صفحه ۲ — درباره ما</div></div>
+        <div class="page-slot" id="slotStats"><div class="page-cap">صفحه ۳ — آمار و دموگرافیک</div></div>
+        <div class="page-slot" id="slotSite"><div class="page-cap">صفحه ۴ — آمار و اعتبار وبسایت</div></div>
+        <div class="page-slot" id="slotServices"><div class="page-cap">صفحه ۵ — خدمات ما</div></div>
+        <div class="page-slot" id="slotReportage"><div class="page-cap">صفحه ۶ — رپورتاژ</div></div>
+        <div class="page-slot" id="slotLinkIntro"><div class="page-cap">صفحه ۷ — بک‌لینک و پرومکس</div></div>
+        <div class="page-slot" id="slotBacklinks"><div class="page-cap">صفحه ۸ — بک لینک‌ها</div></div>
+        <div class="page-slot" id="slotAdPlaces"><div class="page-cap">صفحه ۹ — جزئیات جایگاه‌ها</div></div>
+        <div class="page-slot" id="slotBanners"><div class="page-cap">صفحه ۱۰ — بنرها</div></div>
+        <div class="page-slot" id="slotBanners2"><div class="page-cap">صفحه ۱۱ — همسان‌ها</div></div>
+        <div class="page-slot" id="slotContact"><div class="page-cap">صفحه ۱۲ — اطلاعات ما</div></div>
+        <div class="page-slot" id="slotPush"><div class="page-cap">صفحه ۱۳ — پوش نوتیفیکیشن</div></div>
+        <div class="page-slot" id="slotPackages"><div class="page-cap">صفحه ۱۴ — پکیج‌ها</div></div>
+      </div>
+    </div>
+
+    <!-- SHOW 2 LANDSCAPE -->
+    <div class="view" id="show2View">
+      <div class="showbar"><span>????????? ??????? 2 ? ???? ????</span><button class="show-print" data-print-proposal="show2">خروجی PDF کامل</button></div>
+      <div id="showStage2">
+        <div class="page-slot" id="slot2Cover"><div class="page-cap">صفحه ۱ — کاور عریض</div></div>
+        <div class="page-slot" id="slot2About"><div class="page-cap">صفحه ۲ — درباره ما عریض</div></div>
+        <div class="page-slot" id="slot2Stats"><div class="page-cap">صفحه ۳ — آمار و دموگرافیک عریض</div></div>
+        <div class="page-slot" id="slot2Site"><div class="page-cap">صفحه ۴ — آمار و اعتبار  عریض</div></div>
+        <div class="page-slot" id="slot2Services"><div class="page-cap">صفحه ۵ — خدمات ما عریض</div></div>
+        <div class="page-slot" id="slot2Reportage"><div class="page-cap">صفحه ۶ — رپورتاژ عریض</div></div>
+        <div class="page-slot" id="slot2LinkIntro"><div class="page-cap">صفحه ۷ — بک‌لینک و پرومکس عریض</div></div>
+        <div class="page-slot" id="slot2Backlinks"><div class="page-cap">صفحه ۸ — بک لینک‌ها عریض</div></div>
+        <div class="page-slot" id="slot2AdPlaces"><div class="page-cap">صفحه ۹ — جزئیات جایگاه‌ها عریض</div></div>
+        <div class="page-slot" id="slot2Banners"><div class="page-cap">صفحه ۱۰ — بنرها عریض</div></div>
+        <div class="page-slot" id="slot2Banners2"><div class="page-cap">صفحه ۱۱ — همسان‌ها عریض</div></div>
+        <div class="page-slot" id="slot2Contact"><div class="page-cap">صفحه ۱۲ — اطلاعات ما عریض</div></div>
+        <div class="page-slot" id="slot2Push"><div class="page-cap">صفحه ۱۳ — پوش نوتیفیکیشن عریض</div></div>
+        <div class="page-slot" id="slot2Packages"><div class="page-cap">صفحه ۱۴ — پکیج‌ها عریض</div></div>
+      </div>
+    </div>
+
+    <!-- SHOW 3 CLASSIC LANDSCAPE -->
+    <div class="view active" id="show3View">
+      <div class="showbar"><span>????????? ??????? 3 ? ???? ???? ? ??????</span><button class="show-print" data-print-proposal="show3">خروجی PDF کامل</button></div>
+      <div id="showStage3">
+        <div class="page-slot" id="slot3Cover"><div class="page-cap">صفحه ۱ — کاور کلاسیک</div></div>
+        <div class="page-slot" id="slot3About"><div class="page-cap">صفحه ۲ — درباره ما کلاسیک</div></div>
+        <div class="page-slot" id="slot3Stats"><div class="page-cap">صفحه ۳ — آمار کلاسیک</div></div>
+        <div class="page-slot" id="slot3Site"><div class="page-cap">صفحه ۴ — دیتا کلاسیک</div></div>
+        <div class="page-slot" id="slot3Services"><div class="page-cap">صفحه ۵ — خدمات کلاسیک</div></div>
+        <div class="page-slot" id="slot3Reportage"><div class="page-cap">صفحه ۶ — رپورتاژ کلاسیک</div></div>
+        <div class="page-slot" id="slot3LinkIntro"><div class="page-cap">صفحه ۷ — بک‌لینک و پرومکس کلاسیک</div></div>
+        <div class="page-slot" id="slot3Backlinks"><div class="page-cap">صفحه ۸ — بک لینک‌ها کلاسیک</div></div>
+        <div class="page-slot" id="slot3AdPlaces"><div class="page-cap">صفحه ۹ — جزئیات جایگاه‌ها کلاسیک</div></div>
+        <div class="page-slot" id="slot3Banners"><div class="page-cap">صفحه ۱۰ — بنرها کلاسیک</div></div>
+        <div class="page-slot" id="slot3Banners2"><div class="page-cap">صفحه ۱۱ — همسان‌ها کلاسیک</div></div>
+        <div class="page-slot" id="slot3Contact"><div class="page-cap">صفحه ۱۲ — اطلاعات کلاسیک</div></div>
+        <div class="page-slot" id="slot3Push"><div class="page-cap">صفحه ۱۳ — پوش نوتیفیکیشن کلاسیک</div></div>
+        <div class="page-slot" id="slot3Packages"><div class="page-cap">صفحه ۱۴ — پکیج‌ها کلاسیک</div></div>
+      </div>
+    </div>
+
+    <!-- SHOW 4 FORMAL WHITE -->
+    <div class="view" id="show4View">
+      <div class="showbar"><span>????????? ??????? 4 ? ???? ???? ????</span><button class="show-print" data-print-proposal="show4">خروجی PDF کامل</button></div>
+      <div id="showStage4">
+        <div class="page-slot" id="slot4Cover"><div class="page-cap">صفحه ۱ — کاور رسمی</div></div>
+        <div class="page-slot" id="slot4About"><div class="page-cap">صفحه ۲ — درباره ما رسمی</div></div>
+        <div class="page-slot" id="slot4Stats"><div class="page-cap">صفحه ۳ — آمار رسمی</div></div>
+        <div class="page-slot" id="slot4Site"><div class="page-cap">صفحه ۴ — دیتا رسمی</div></div>
+        <div class="page-slot" id="slot4Services"><div class="page-cap">صفحه ۵ — خدمات رسمی</div></div>
+        <div class="page-slot" id="slot4Reportage"><div class="page-cap">صفحه ۶ — رپورتاژ رسمی</div></div>
+        <div class="page-slot" id="slot4LinkIntro"><div class="page-cap">صفحه ۷ — معرفی لینک رسمی</div></div>
+        <div class="page-slot" id="slot4Backlinks"><div class="page-cap">صفحه ۸ — بک لینک‌ها رسمی</div></div>
+        <div class="page-slot" id="slot4AdPlaces"><div class="page-cap">صفحه ۹ — جایگاه‌ها رسمی</div></div>
+        <div class="page-slot" id="slot4Banners"><div class="page-cap">صفحه ۱۰ — بنرها رسمی</div></div>
+        <div class="page-slot" id="slot4Banners2"><div class="page-cap">صفحه ۱۱ — همسان‌ها رسمی</div></div>
+        <div class="page-slot" id="slot4Contact"><div class="page-cap">صفحه ۱۲ — اطلاعات رسمی</div></div>
+        <div class="page-slot" id="slot4Push"><div class="page-cap">صفحه ۱۳ — پوش نوتیفیکیشن رسمی</div></div>
+        <div class="page-slot" id="slot4Packages"><div class="page-cap">صفحه ۱۴ — پکیج‌ها رسمی</div></div>
+      </div>
+    </div>
+
+    <!-- ADMIN -->
+    <div class="view" id="adminView">
+      <aside class="controls">
+        <div class="editsel">
+          <div class="seg" id="editSeg">
+            <button data-page="cover" class="on">ویرایش کاور</button>
+            <button data-page="about">ویرایش درباره</button>
+            <button data-page="stats">ویرایش آمار</button>
+            <button data-page="site">ویرایش دیتا</button>
+            <button data-page="services">ویرایش خدمات</button>
+            <button data-page="reportage">ویرایش رپورتاژ</button>
+            <button data-page="linkIntro">ویرایش معرفی لینک</button>
+            <button data-page="backlinks">ویرایش بک لینک</button>
+            <button data-page="banners">ویرایش بنرها</button>
+            <button data-page="contact">ویرایش اطلاعات</button>
+            <button data-page="push">ویرایش پوش</button>
+            <button data-page="packages">ویرایش پکیج‌ها</button>
+          </div>
+        </div>
+
+        <!-- COVER CONTROLS -->
+        <div id="coverCtrls">
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5h16v2M9 5v14M7 19h4"/></svg> ??????? ????</h3>
+            <div class="body">
+              <div class="field"><label>عنوان کوچک</label><input type="text" id="c-eyebrow"></div>
+              <div class="field"><label>عنوان اصلی</label><textarea id="c-title"></textarea></div>
+              <div class="field"><label>زیرعنوان</label><textarea id="c-subtitle"></textarea></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg> ????</h3>
+            <div class="body">
+              <div class="filebox" id="dropLogo"><span>????? ???? ?? ??????/??? ?? (PNG ????)</span><input type="file" id="c-logo" accept="image/*" hidden></div>
+              <div class="field" style="margin-top:13px"><label>اندازه لوگو</label><input type="range" id="c-logosize" min="90" max="220" step="2"></div>
+              <div class="field"><label>??? ???????? ????</label>
+                <div class="row"><input type="color" id="c-logobg-picker"><input type="text" id="c-logobg" placeholder="#ffffff ?? transparent"></div>
+                <div class="sumnote">?? ??? ???? #ffffff ???? ???? ?? transparent ???? ???? ?????.</div>
+              </div>
+              <button class="btn ghost sm" id="c-resetlogobg" style="margin-bottom:8px">حذف رنگ پس‌زمینه لوگو</button>
+              <button class="btn ghost" id="c-rmlogo" style="margin-top:4px">حذف لوگو و بازگشت به متن نمناک</button>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 010 18z"/></svg> ???? ????</h3>
+            <div class="body">
+              <div class="field"><label>اندازه متن عنوان</label><input type="range" id="c-titlescale" min="0.8" max="1.3" step="0.02"></div>
+              <label class="switch" style="margin-bottom:11px">????? ????<input type="checkbox" id="c-frame"><span class="toggle"></span></label>
+              <label class="switch" style="margin-bottom:11px">????? ??? ??? ????<input type="checkbox" id="c-halo"><span class="toggle"></span></label>
+              <label class="switch">????? ????<input type="checkbox" id="c-showfooter"><span class="toggle"></span></label>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7V5h18v2M9 5v14M7 19h10"/></svg> ???? ????</h3>
+            <div class="body">
+              <div class="field"><label>متن راست (تاریخ)</label><input type="text" id="c-date"></div>
+              <div class="field"><label>متن چپ (نسخه)</label><input type="text" id="c-version"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ABOUT CONTROLS -->
+        <div id="aboutCtrls" style="display:none">
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5h16v2M9 5v14M7 19h4"/></svg> ??????? ?????? ??</h3>
+            <div class="body">
+              <div class="field"><label>عنوان کوچک</label><input type="text" id="a-eyebrow"></div>
+              <div class="field"><label>عنوان اصلی</label><input type="text" id="a-title"></div>
+              <div class="field"><label>متن صفحه</label><textarea id="a-body" style="min-height:150px"></textarea><div class="sumnote">?? ?? ?? ???????? ??? ??????.</div></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg> ???????? ?????</h3>
+            <div class="body">
+              <div class="field"><label>عدد 1</label><input type="text" id="a-f1n"></div>
+              <div class="field"><label>توضیح 1</label><input type="text" id="a-f1d"></div>
+              <div class="field"><label>عدد 2</label><input type="text" id="a-f2n"></div>
+              <div class="field"><label>توضیح 2</label><input type="text" id="a-f2d"></div>
+              <div class="field"><label>عدد 3</label><input type="text" id="a-f3n"></div>
+              <div class="field"><label>توضیح 3</label><input type="text" id="a-f3d"></div>
+              <div class="field"><label>عدد 4</label><input type="text" id="a-f4n"></div>
+              <div class="field"><label>توضیح 4</label><input type="text" id="a-f4d"></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/></svg> ???? ? ????</h3>
+            <div class="body">
+              <label class="switch" style="margin-bottom:11px">????? ????<input type="checkbox" id="a-frame"><span class="toggle"></span></label>
+              <label class="switch" style="margin-bottom:13px">????? ????<input type="checkbox" id="a-showfooter"><span class="toggle"></span></label>
+              <div class="field"><label>عنوان سمت راست</label><input type="text" id="a-fl"></div>
+              <div class="field"><label>عنوان سمت چپ</label><input type="text" id="a-fr"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STATS CONTROLS -->
+        <div id="statsCtrls" style="display:none">
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5h16v2M9 5v14M7 19h4"/></svg> ??????? ????</h3>
+            <div class="body">
+              <div class="field"><label>عنوان کوچک</label><input type="text" id="s-eyebrow"></div>
+              <div class="field"><label>عنوان اصلی</label><input type="text" id="s-title"></div>
+              <div class="field"><label>عنوان بخش سن</label><input type="text" id="s-age-title"></div>
+              <div class="field"><label>عنوان بخش شهر</label><input type="text" id="s-city-title"></div>
+              <label class="switch" style="margin-bottom:12px">????? ?? ????? ??<input type="checkbox" id="s-showtotal"><span class="toggle"></span></label>
+              <div class="field"><label>متن کاربر کل</label><input type="text" id="s-total"><div class="sumnote">??? ?? ??? ??...?? ????? ?? ????? ???</div></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20a6 6 0 0112 0M14.5 20a4.5 4.5 0 016.5-4"/></svg> ?????</h3>
+            <div class="body">
+              <div class="field"><label>?<span id="lbl-f">??</span>? <b id="fval"></b>% ? ?<span id="lbl-m">???</span>? <b id="mval"></b>%</label><input type="range" id="s-female" min="0" max="100" step="1"></div>
+              <div class="field"><label>برچسب گروه زن</label><input type="text" id="s-flabel"></div>
+              <div class="field"><label>برچسب گروه مرد</label><input type="text" id="s-mlabel"></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg> ????? ???</h3>
+            <div class="body"><div id="ageList"></div><button class="btn ghost" id="addAge">+ افزودن رده سنی</button><div class="sumnote" id="ageSum" style="margin-top:6px"></div></div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> ????? (????)</h3>
+            <div class="body"><div id="cityList"></div><button class="btn ghost" id="addCity">+ افزودن شهر</button><div class="sumnote" style="margin-top:6px">????? ???? ???????.</div></div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/></svg> ???? ???? ????</h3>
+            <div class="body">
+              <label class="switch" style="margin-bottom:11px">????? ????<input type="checkbox" id="s-frame"><span class="toggle"></span></label>
+              <label class="switch">????? ????<input type="checkbox" id="s-showfooter"><span class="toggle"></span></label>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7V5h18v2M9 5v14M7 19h10"/></svg> ???? ????</h3>
+            <div class="body">
+              <div class="field"><label>متن راست</label><input type="text" id="s-fl"></div>
+              <div class="field"><label>متن چپ</label><input type="text" id="s-fr"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SITE CONTROLS -->
+        <div id="siteCtrls" style="display:none">
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5h16v2M9 5v14M7 19h4"/></svg> ??????? ??????</h3>
+            <div class="body">
+              <div class="field"><label>عنوان کوچک</label><input type="text" id="w-eyebrow"></div>
+              <div class="field"><label>عنوان اصلی</label><input type="text" id="w-title"></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="M7 14l3-3 3 3 5-6"/></svg> ???????? ????</h3>
+            <div class="body">
+              <div class="field"><label>کاربران ماهانه (عدد)</label><input type="text" id="w-users"><div class="sumnote">????: ??? ??????</div></div>
+              <div class="field"><label>برچسب کاربران</label><input type="text" id="w-userslabel"></div>
+              <div class="field"><label>بازدید صفحه ماهانه (عدد)</label><input type="text" id="w-pv"></div>
+              <div class="field"><label>برچسب بازدید</label><input type="text" id="w-pvlabel"></div>
+              <div class="field"><label>مقالات منتشرشده (عدد)</label><input type="text" id="w-articles"><div class="sumnote">????: ??????+</div></div>
+              <div class="field"><label>برچسب مقالات</label><input type="text" id="w-articleslabel"></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> ?????? ?????</h3>
+            <div class="body">
+              <div class="field"><label>Domain Rating: <b id="drval"></b> / ???</label><input type="range" id="w-dr" min="0" max="100" step="1"></div>
+              <div class="field"><label>برچسب DR</label><input type="text" id="w-drlabel"></div>
+              <div class="field"><label>Domain Authority: <b id="daval"></b> / ???</label><input type="range" id="w-da" min="0" max="100" step="1"></div>
+              <div class="field"><label>برچسب DA</label><input type="text" id="w-dalabel"></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="14" height="10" rx="1"/><rect x="16" y="8" width="6" height="11" rx="1"/></svg> ??? ??????</h3>
+            <div class="body">
+              <div class="field"><label>?<span id="m-name">??????</span>? <b id="mobval"></b>% ? ?<span id="d-name">??????</span>? <b id="dskval"></b>%</label><input type="range" id="w-mobile" min="0" max="100" step="1"></div>
+              <div class="field"><label>برچسب موبایل</label><input type="text" id="w-mlabel"></div>
+              <div class="field"><label>برچسب دسکتاپ</label><input type="text" id="w-dlabel"></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> ????????????? ?????</h3>
+            <div class="body"><div id="catList"></div><button class="btn ghost" id="addCat">+ افزودن دسته</button><div class="sumnote" style="margin-top:6px">????? ???? ???????.</div></div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/></svg> ???? ? ????</h3>
+            <div class="body">
+              <label class="switch" style="margin-bottom:11px">????? ????<input type="checkbox" id="w-frame"><span class="toggle"></span></label>
+              <label class="switch" style="margin-bottom:13px">????? ????<input type="checkbox" id="w-showfooter"><span class="toggle"></span></label>
+              <div class="field"><label>عنوان سمت راست</label><input type="text" id="w-fl"></div>
+              <div class="field"><label>عنوان سمت چپ</label><input type="text" id="w-fr"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SERVICES CONTROLS -->
+        <div id="servicesCtrls" style="display:none">
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5h16v2M9 5v14M7 19h4"/></svg> ??????? ?????</h3>
+            <div class="body">
+              <div class="field"><label>عنوان کوچک</label><input type="text" id="v-eyebrow"></div>
+              <div class="field"><label>عنوان اصلی</label><input type="text" id="v-title"></div>
+              <div class="field"><label>عنوان ریشه خدمات</label><input type="text" id="v-rootlabel"></div>
+              <div class="field"><label>متن توضیح خدمات</label><textarea id="v-note"></textarea></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M6 12h12M9 18h6"/></svg> ???????? ?????</h3>
+            <div class="body">
+              <div class="field"><label>عنوان گروه ۱</label><input type="text" id="v-g1-title"></div>
+              <div class="field"><label>آیتم‌های گروه ۱</label><textarea id="v-g1-items"></textarea></div>
+              <div class="field"><label>عنوان گروه ۲</label><input type="text" id="v-g2-title"></div>
+              <div class="field"><label>آیتم‌های گروه ۲</label><textarea id="v-g2-items"></textarea></div>
+              <div class="field"><label>عنوان گروه ۳</label><input type="text" id="v-g3-title"></div>
+              <div class="field"><label>آیتم‌های گروه ۳</label><textarea id="v-g3-items"></textarea><div class="sumnote">?? ?? ?? ???? ?????.</div></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/></svg> ???? ? ????</h3>
+            <div class="body">
+              <label class="switch" style="margin-bottom:11px">????? ????<input type="checkbox" id="v-frame"><span class="toggle"></span></label>
+              <label class="switch" style="margin-bottom:13px">????? ????<input type="checkbox" id="v-showfooter"><span class="toggle"></span></label>
+              <div class="field"><label>عنوان سمت راست</label><input type="text" id="v-fl"></div>
+              <div class="field"><label>عنوان سمت چپ</label><input type="text" id="v-fr"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- REPORTAGE CONTROLS -->
+        <div id="reportageCtrls" style="display:none">
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5h16v2M9 5v14M7 19h4"/></svg> ??????? ???????</h3>
+            <div class="body">
+              <div class="field"><label>عنوان کوچک</label><input type="text" id="r-eyebrow"></div>
+              <div class="field"><label>عنوان اصلی</label><input type="text" id="r-title"></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg> ??? ???</h3>
+            <div class="body">
+              <div class="field"><label>قیمت قبلی</label><input type="text" id="r-p1-old"></div>
+              <div class="field"><label>قیمت نهایی</label><input type="text" id="r-p1-price"></div>
+              <div class="field"><label>برچسب تخفیف</label><input type="text" id="r-p1-discount"></div>
+              <div class="field"><label>توضیح پلن</label><textarea id="r-p1-title"></textarea></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg> ??? ???</h3>
+            <div class="body">
+              <div class="field"><label>قیمت قبلی</label><input type="text" id="r-p2-old"></div>
+              <div class="field"><label>قیمت نهایی</label><input type="text" id="r-p2-price"></div>
+              <div class="field"><label>برچسب تخفیف</label><input type="text" id="r-p2-discount"></div>
+              <div class="field"><label>توضیح پلن</label><textarea id="r-p2-title"></textarea></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg> ?????? ??????</h3>
+            <div class="body">
+              <div class="field"><label>مشخصات</label><textarea id="r-specs" style="min-height:130px"></textarea><div class="sumnote">?? ?? ?? ???? ?????.</div></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/></svg> ???? ? ????</h3>
+            <div class="body">
+              <label class="switch" style="margin-bottom:11px">????? ????<input type="checkbox" id="r-frame"><span class="toggle"></span></label>
+              <label class="switch" style="margin-bottom:13px">????? ????<input type="checkbox" id="r-showfooter"><span class="toggle"></span></label>
+              <div class="field"><label>عنوان سمت راست</label><input type="text" id="r-fl"></div>
+              <div class="field"><label>عنوان سمت چپ</label><input type="text" id="r-fr"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- LINK INTRO CONTROLS -->
+        <div id="linkIntroCtrls" style="display:none">
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5h16v2M9 5v14M7 19h4"/></svg> ????? ??????? ? ??????</h3>
+            <div class="body">
+              <div class="field"><label>عنوان کوچک</label><input type="text" id="li-eyebrow"></div>
+              <div class="field"><label>عنوان اصلی</label><input type="text" id="li-title"></div>
+              <div class="field"><label>توضیح رپورتاژ آگهی</label><textarea id="li-reportage-lead"></textarea></div>
+              <div class="field"><label>مزیت‌های رپورتاژ آگهی</label><textarea id="li-reportage-items"></textarea></div>
+              <div class="field"><label>توضیح بک‌لینک</label><textarea id="li-backlink-lead"></textarea></div>
+              <div class="field"><label>مزیت‌های بک‌لینک</label><textarea id="li-backlink-items"></textarea><div class="sumnote">?? ?? ?? ???? ?????.</div></div>
+              <div class="field"><label>توضیح لینک پرومکس</label><textarea id="li-promax-lead"></textarea></div>
+              <div class="field"><label>مزیت‌های لینک پرومکس</label><textarea id="li-promax-items" style="min-height:120px"></textarea></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/></svg> ???? ? ????</h3>
+            <div class="body">
+              <label class="switch" style="margin-bottom:11px">????? ????<input type="checkbox" id="li-frame"><span class="toggle"></span></label>
+              <label class="switch" style="margin-bottom:13px">????? ????<input type="checkbox" id="li-showfooter"><span class="toggle"></span></label>
+              <div class="field"><label>عنوان سمت راست</label><input type="text" id="li-fl"></div>
+              <div class="field"><label>عنوان سمت چپ</label><input type="text" id="li-fr"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BACKLINKS CONTROLS -->
+        <div id="backlinksCtrls" style="display:none">
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5h16v2M9 5v14M7 19h4"/></svg> ??????? ?? ???????</h3>
+            <div class="body">
+              <div class="field"><label>عنوان کوچک</label><input type="text" id="b-eyebrow"></div>
+              <div class="field"><label>عنوان اصلی</label><input type="text" id="b-title"></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg> ???????? ????</h3>
+            <div class="body">
+              <div class="field"><label>کد | محل نمایش | فالو/نوفالو | قیمت ماهانه</label><textarea id="b-rows" style="min-height:150px"></textarea><div class="sumnote">?? ?? ?? ???? ???. ??????? ?? ?? ????? | ??? ??.</div></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/></svg> ???? ? ????</h3>
+            <div class="body">
+              <label class="switch" style="margin-bottom:11px">????? ????<input type="checkbox" id="b-frame"><span class="toggle"></span></label>
+              <label class="switch" style="margin-bottom:13px">????? ????<input type="checkbox" id="b-showfooter"><span class="toggle"></span></label>
+              <div class="field"><label>عنوان سمت راست</label><input type="text" id="b-fl"></div>
+              <div class="field"><label>عنوان سمت چپ</label><input type="text" id="b-fr"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BANNERS CONTROLS -->
+        <div id="bannersCtrls" style="display:none">
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5h16v2M9 5v14M7 19h4"/></svg> ??????? ?????</h3>
+            <div class="body">
+              <div class="field"><label>عنوان کوچک</label><input type="text" id="n-eyebrow"></div>
+              <div class="field"><label>عنوان اصلی</label><input type="text" id="n-title"></div>
+              <div class="field"><label>عنوان صفحه دوم</label><input type="text" id="n-title2"></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10M7 13h6"/></svg> ???????? ???</h3>
+            <div class="body">
+              <div class="field"><label>نام جایگاه | دسکتاپ نمایش | موبایل نمایش | هزینه ماهانه</label><textarea id="n-rows" style="min-height:170px"></textarea><div class="sumnote">?? ?? ?? ???? ???. ??????? ?? ?? ????? | ??? ??.</div></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/></svg> ???? ? ????</h3>
+            <div class="body">
+              <label class="switch" style="margin-bottom:11px">????? ????<input type="checkbox" id="n-frame"><span class="toggle"></span></label>
+              <label class="switch" style="margin-bottom:13px">????? ????<input type="checkbox" id="n-showfooter"><span class="toggle"></span></label>
+              <div class="field"><label>عنوان سمت راست</label><input type="text" id="n-fl"></div>
+              <div class="field"><label>عنوان سمت چپ</label><input type="text" id="n-fr"></div>
+              <div class="field"><label>عنوان سمت چپ صفحه دوم</label><input type="text" id="n-fr2"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONTACT CONTROLS -->
+        <div id="contactCtrls" style="display:none">
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5h16v2M9 5v14M7 19h4"/></svg> ??????? ??</h3>
+            <div class="body">
+              <div class="field"><label>عنوان کوچک</label><input type="text" id="x-eyebrow"></div>
+              <div class="field"><label>عنوان اصلی</label><input type="text" id="x-title"></div>
+              <div class="field"><label>ایمیل</label><input type="text" id="x-email"></div>
+              <div class="field"><label>????? ?????</label><div class="filebox contact-icon-upload" data-icon-upload="email"><span>????? ????? ?????</span><input type="file" id="x-emailicon" accept="image/*" hidden></div></div>
+              <div class="field"><label>تلگرام</label><input type="text" id="x-telegram"></div>
+              <div class="field"><label>????? ??????</label><div class="filebox contact-icon-upload" data-icon-upload="telegram"><span>????? ????? ??????</span><input type="file" id="x-telegramicon" accept="image/*" hidden></div></div>
+              <div class="field"><label>تماس</label><input type="text" id="x-phone"></div>
+              <div class="field"><label>????? ????</label><div class="filebox contact-icon-upload" data-icon-upload="phone"><span>????? ????? ????</span><input type="file" id="x-phoneicon" accept="image/*" hidden></div></div>
+              <div class="field"><label>ایتا</label><input type="text" id="x-eitaa"></div>
+              <div class="field"><label>????? ????</label><div class="filebox contact-icon-upload" data-icon-upload="eitaa"><span>????? ????? ????</span><input type="file" id="x-eitaaicon" accept="image/*" hidden></div><button class="btn ghost sm" id="x-clearicons" style="margin-top:8px">??? ????????? ??????</button></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/></svg> ???? ? ????</h3>
+            <div class="body">
+              <label class="switch" style="margin-bottom:11px">????? ????<input type="checkbox" id="x-frame"><span class="toggle"></span></label>
+              <label class="switch" style="margin-bottom:13px">????? ????<input type="checkbox" id="x-showfooter"><span class="toggle"></span></label>
+              <div class="field"><label>عنوان سمت راست</label><input type="text" id="x-fl"></div>
+              <div class="field"><label>عنوان سمت چپ</label><input type="text" id="x-fr"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PUSH CONTROLS -->
+        <div id="pushCtrls" style="display:none">
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 17h5l-1.4-1.4A2 2 0 0118 14.2V11a6 6 0 10-12 0v3.2a2 2 0 01-.6 1.4L4 17h5"/><path d="M10 21h4"/></svg> ??? ??????????</h3>
+            <div class="body">
+              <div class="field"><label>عنوان کوچک</label><input type="text" id="p-eyebrow"></div>
+              <div class="field"><label>عنوان اصلی</label><input type="text" id="p-title"></div>
+              <div class="field"><label>توضیح صفحه</label><textarea id="p-lead"></textarea></div>
+              <div class="field"><label>مزیت‌ها</label><textarea id="p-items"></textarea><div class="sumnote">?? ?? ?? ???? ?????.</div></div>
+              <div class="field"><label>متن قیمت</label><textarea id="p-price-label"></textarea></div>
+              <div class="field"><label>قیمت</label><input type="text" id="p-price"></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/></svg> ????</h3>
+            <div class="body">
+              <label class="switch">????? ????<input type="checkbox" id="p-frame"><span class="toggle"></span></label>
+            </div>
+          </div>
+        </div>
+
+        <!-- PACKAGES CONTROLS -->
+        <div id="packagesCtrls" style="display:none">
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V5h16v2M9 5v14M7 19h4"/></svg> ??????? ???????</h3>
+            <div class="body">
+              <div class="field"><label>عنوان کوچک</label><input type="text" id="k-eyebrow"></div>
+              <div class="field"><label>عنوان اصلی</label><input type="text" id="k-title"></div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 16V8a2 2 0 00-1-1.7l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.7l7 4a2 2 0 002 0l7-4a2 2 0 001-1.7z"/><path d="M3.3 7L12 12l8.7-5M12 22V12"/></svg> ???????? ????</h3>
+            <div class="body">
+              <div class="field">
+                <label>????: ????? ???? | ??? ??? ????? | ???? ????? | ?????????</label>
+                <textarea id="k-rows" style="min-height:260px"></textarea>
+                <div class="sumnote">??? ?? ????? ????? ?? ?? ???? ???? | ????? ????. ??? ??????? ?? ?? ???? ?????.</div>
+              </div>
+            </div>
+          </div>
+          <div class="group">
+            <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/></svg> ????</h3>
+            <div class="body">
+              <label class="switch">????? ????<input type="checkbox" id="k-frame"><span class="toggle"></span></label>
+            </div>
+          </div>
+        </div>
+
+        <!-- SHARED -->
+        <div class="group" style="margin-top:12px">
+          <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 7h12M8 12h12M8 17h12"/><path d="M4 7h.01M4 12h.01M4 17h.01"/></svg> ????? ?????</h3>
+          <div class="body">
+            <div class="page-order-list" id="pageOrderList"></div>
+            <button class="btn ghost sm" id="btn-resetorder" style="margin-top:10px">بازگشت به ترتیب پیش‌فرض</button>
+            <div class="sumnote" style="margin-top:8px">?? ???????? ????/????? ?? ?????? ????? ????? ? PDF ???? ???????.</div>
+          </div>
+        </div>
+        <div class="group" style="margin-top:12px">
+          <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 010 18z"/></svg> ?? (????? ?? ????????)</h3>
+          <div class="body">
+            <div class="themes" id="themes"></div>
+            <div class="field" style="margin-top:14px"><label>??? ?????? (???????)</label>
+              <div class="row"><input type="color" id="i-accent"><button class="btn ghost sm" id="btn-resetaccent">بازنشانی رنگ</button></div></div>
+          </div>
+        </div>
+        <div class="group">
+          <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg> ?????</h3>
+          <div class="body">
+            <button class="btn primary" id="btn-printall" style="margin-bottom:9px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9V3h12v6M6 18H4v-5a2 2 0 012-2h12a2 2 0 012 2v5h-2M8 14h8v7H8z"/></svg> ??? ?? ???????? (PDF)</button>
+            <div class="btn-row">
+              <button class="btn" id="btn-png">PNG صفحه فعلی</button>
+              <button class="btn" id="btn-print1">چاپ صفحه فعلی</button>
+            </div>
+            <button class="btn ghost" id="btn-reset" style="margin-top:9px">بازنشانی تنظیمات</button>
+          </div>
+        </div>
+        <div class="saved" id="savedNote">تغییرات به‌صورت خودکار ذخیره می‌شود</div>
+      </aside>
+      <div class="preview-pane"><div class="tagpv">پیش‌نمایش زنده · صفحه‌ای که در حال ویرایش آنی</div><div id="previewStage" style="display:contents"></div></div>
+    </div>
+  </div>
+
+  <div id="printArea"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script>
+(function(){
+  const txt=(sel,value)=>document.querySelectorAll(sel).forEach(el=>{el.textContent=value;});
+  const field=(id,value)=>{
+    const el=document.getElementById(id);
+    const label=el&&el.closest(".field")&&el.closest(".field").querySelector("label");
+    if(label)label.childNodes[0].nodeValue=value;
+  };
+  const title=(sel,value)=>{const el=document.querySelector(sel+" h3");if(el)el.lastChild.nodeValue=" "+value;};
+  document.title="پنل پروپوزال نمناک";
+  const brand=document.querySelector(".brand");
+  if(brand)brand.innerHTML='<span class="dot"></span> پروپوزال نمناک <small id="brandSub">· در حال ویرایش</small>';
+  txt('[data-tab="show3"]',"نسخه پرپوزال 3");
+  txt('[data-tab="admin"]',"پنل ادمین");
+  const pageNames=["کاور","درباره ما","آمار و دموگرافیک","آمار و اعتبار وبسایت","خدمات ما","رپورتاژ","بک‌لینک و پرومکس","بک لینک‌ها","جزئیات جایگاه‌ها","بنرها","همسان‌ها","اطلاعات ما","پوش نوتیفیکیشن","پکیج‌ها"];
+  const nums=["۱","۲","۳","۴","۵","۶","۷","۸","۹","۱۰","۱۱","۱۲","۱۳","۱۴"];
+  const ids=["Cover","About","Stats","Site","Services","Reportage","LinkIntro","Backlinks","AdPlaces","Banners","Banners2","Contact","Push","Packages"];
+  const cap=(prefix,suffix,mapper)=>ids.forEach((id,i)=>txt("#slot"+prefix+id+" .page-cap","صفحه "+nums[i]+" — "+mapper(pageNames[i])+(suffix?" "+suffix:"")));
+  txt("#showView .showbar span","پیش‌نمایش پروپوزال — برای دیدن صفحه‌ی بعد اسکرول کن");
+  txt("#show2View .showbar span","پیش‌نمایش پرپوزال 2 — نسخه عریض");
+  txt("#show3View .showbar span","پیش‌نمایش پرپوزال 3 — نسخه سفید و کلاسیک");
+  txt("#show4View .showbar span","پیش‌نمایش پرپوزال 4 — نسخه سفید رسمی");
+  txt(".show-print","خروجی PDF کامل");
+  cap("","",x=>x);
+  cap("2","عریض",x=>x.replace("وبسایت",""));
+  cap("3","کلاسیک",x=>x.replace("آمار و دموگرافیک","آمار").replace("آمار و اعتبار وبسایت","دیتا").replace("خدمات ما","خدمات").replace("اطلاعات ما","اطلاعات"));
+  cap("4","رسمی",x=>x.replace("آمار و دموگرافیک","آمار").replace("آمار و اعتبار وبسایت","دیتا").replace("بک‌لینک و پرومکس","معرفی لینک").replace("جزئیات جایگاه‌ها","جایگاه‌ها").replace("خدمات ما","خدمات").replace("اطلاعات ما","اطلاعات"));
+  const edit={cover:"ویرایش کاور",about:"ویرایش درباره",stats:"ویرایش آمار",site:"ویرایش دیتا",services:"ویرایش خدمات",reportage:"ویرایش رپورتاژ",linkIntro:"ویرایش معرفی لینک",backlinks:"ویرایش بک لینک",banners:"ویرایش بنرها",contact:"ویرایش اطلاعات",push:"ویرایش پوش",packages:"ویرایش پکیج‌ها"};
+  Object.entries(edit).forEach(([k,v])=>txt('[data-page="'+k+'"]',v));
+  title("#coverCtrls .group:nth-of-type(1)","تنظیمات کاور"); title("#coverCtrls .group:nth-of-type(2)","لوگو"); title("#coverCtrls .group:nth-of-type(3)","ظاهر کاور"); title("#coverCtrls .group:nth-of-type(4)","فوتر کاور");
+  field("c-eyebrow","عنوان کوچک");field("c-title","عنوان اصلی");field("c-subtitle","زیرعنوان");field("c-logosize","اندازه لوگو");field("c-logobg-picker","رنگ پس‌زمینه لوگو");field("c-titlescale","اندازه متن عنوان");field("c-date","متن راست (تاریخ)");field("c-version","متن چپ (نسخه)");
+  txt("#dropLogo span","تصویر لوگو را انتخاب/رها کن (PNG شفاف)");txt("#c-resetlogobg","حذف رنگ پس‌زمینه لوگو");txt("#c-rmlogo","حذف لوگو و بازگشت به متن نمناک");
+  title("#aboutCtrls .group:nth-of-type(1)","تنظیمات درباره ما");title("#aboutCtrls .group:nth-of-type(2)","کارت‌های آماری");title("#aboutCtrls .group:nth-of-type(3)","کادر و فوتر");
+  field("a-eyebrow","عنوان کوچک");field("a-title","عنوان اصلی");field("a-body","متن صفحه");["1","2","3","4"].forEach(i=>{field("a-f"+i+"n","عدد "+i);field("a-f"+i+"d","توضیح "+i);});field("a-fl","عنوان سمت راست");field("a-fr","عنوان سمت چپ");
+  title("#statsCtrls .group:nth-of-type(1)","تنظیمات آمار");title("#statsCtrls .group:nth-of-type(2)","جنسیت");title("#statsCtrls .group:nth-of-type(3)","توزیع سنی");title("#statsCtrls .group:nth-of-type(4)","شهرها (درصد)");title("#statsCtrls .group:nth-of-type(5)","ظاهر صفحه آمار");title("#statsCtrls .group:nth-of-type(6)","فوتر آمار");
+  field("s-eyebrow","عنوان کوچک");field("s-title","عنوان اصلی");field("s-age-title","عنوان بخش سن");field("s-city-title","عنوان بخش شهر");field("s-total","متن کاربر کل");field("s-flabel","برچسب گروه زن");field("s-mlabel","برچسب گروه مرد");field("s-fl","متن راست");field("s-fr","متن چپ");txt("#addAge","+ افزودن رده سنی");txt("#addCity","+ افزودن شهر");
+  title("#siteCtrls .group:nth-of-type(1)","تنظیمات وبسایت");title("#siteCtrls .group:nth-of-type(2)","شاخص‌های اصلی");title("#siteCtrls .group:nth-of-type(3)","اعتبار دامنه");title("#siteCtrls .group:nth-of-type(4)","نوع دستگاه");title("#siteCtrls .group:nth-of-type(5)","دسته‌بندی‌های محتوا");title("#siteCtrls .group:nth-of-type(6)","کادر و فوتر");
+  ["w-eyebrow:عنوان کوچک","w-title:عنوان اصلی","w-users:کاربران ماهانه (عدد)","w-userslabel:برچسب کاربران","w-pv:بازدید صفحه ماهانه (عدد)","w-pvlabel:برچسب بازدید","w-articles:مقالات منتشرشده (عدد)","w-articleslabel:برچسب مقالات","w-drlabel:برچسب DR","w-dalabel:برچسب DA","w-mlabel:برچسب موبایل","w-dlabel:برچسب دسکتاپ","w-fl:عنوان سمت راست","w-fr:عنوان سمت چپ"].forEach(x=>{const [id,v]=x.split(":");field(id,v);});txt("#addCat","+ افزودن دسته");
+  title("#servicesCtrls .group:nth-of-type(1)","تنظیمات خدمات");title("#servicesCtrls .group:nth-of-type(2)","گروه‌های خدمات");title("#servicesCtrls .group:nth-of-type(3)","کادر و فوتر");
+  ["v-eyebrow:عنوان کوچک","v-title:عنوان اصلی","v-rootlabel:عنوان ریشه خدمات","v-note:متن توضیح خدمات","v-g1-title:عنوان گروه ۱","v-g1-items:آیتم‌های گروه ۱","v-g2-title:عنوان گروه ۲","v-g2-items:آیتم‌های گروه ۲","v-g3-title:عنوان گروه ۳","v-g3-items:آیتم‌های گروه ۳","v-fl:عنوان سمت راست","v-fr:عنوان سمت چپ"].forEach(x=>{const [id,v]=x.split(":");field(id,v);});
+  title("#reportageCtrls .group:nth-of-type(1)","تنظیمات رپورتاژ");title("#reportageCtrls .group:nth-of-type(2)","پلن اول");title("#reportageCtrls .group:nth-of-type(3)","پلن دوم");title("#reportageCtrls .group:nth-of-type(4)","مشخصات انتشار");title("#reportageCtrls .group:nth-of-type(5)","کادر و فوتر");
+  ["r-eyebrow:عنوان کوچک","r-title:عنوان اصلی","r-p1-old:قیمت قبلی","r-p1-price:قیمت نهایی","r-p1-discount:برچسب تخفیف","r-p1-title:توضیح پلن","r-p2-old:قیمت قبلی","r-p2-price:قیمت نهایی","r-p2-discount:برچسب تخفیف","r-p2-title:توضیح پلن","r-specs:مشخصات","r-fl:عنوان سمت راست","r-fr:عنوان سمت چپ"].forEach(x=>{const [id,v]=x.split(":");field(id,v);});
+  title("#linkIntroCtrls .group:nth-of-type(1)","معرفی بک‌لینک و پرومکس");title("#linkIntroCtrls .group:nth-of-type(2)","کادر و فوتر");
+  ["li-eyebrow:عنوان کوچک","li-title:عنوان اصلی","li-reportage-lead:توضیح رپورتاژ آگهی","li-reportage-items:مزیت‌های رپورتاژ آگهی","li-backlink-lead:توضیح بک‌لینک","li-backlink-items:مزیت‌های بک‌لینک","li-promax-lead:توضیح لینک پرومکس","li-promax-items:مزیت‌های لینک پرومکس","li-fl:عنوان سمت راست","li-fr:عنوان سمت چپ"].forEach(x=>{const [id,v]=x.split(":");field(id,v);});
+  title("#backlinksCtrls .group:nth-of-type(1)","تنظیمات بک لینک‌ها");title("#backlinksCtrls .group:nth-of-type(2)","جدول‌های لینک");title("#backlinksCtrls .group:nth-of-type(3)","کادر و فوتر");
+  ["b-eyebrow:عنوان کوچک","b-title:عنوان اصلی","b-rows:کد | محل نمایش | فالو/نوفالو | قیمت ماهانه","b-fl:عنوان سمت راست","b-fr:عنوان سمت چپ"].forEach(x=>{const [id,v]=x.split(":");field(id,v);});
+  title("#bannersCtrls .group:nth-of-type(1)","تنظیمات بنرها");title("#bannersCtrls .group:nth-of-type(2)","جدول‌های بنر");title("#bannersCtrls .group:nth-of-type(3)","کادر و فوتر");
+  ["n-eyebrow:عنوان کوچک","n-title:عنوان اصلی","n-title2:عنوان صفحه دوم","n-rows:نام جایگاه | دسکتاپ نمایش | موبایل نمایش | هزینه ماهانه","n-fl:عنوان سمت راست","n-fr:عنوان سمت چپ","n-fr2:عنوان سمت چپ صفحه دوم"].forEach(x=>{const [id,v]=x.split(":");field(id,v);});
+  title("#contactCtrls .group:nth-of-type(1)","اطلاعات ما");title("#contactCtrls .group:nth-of-type(2)","کادر و فوتر");
+  ["x-eyebrow:عنوان کوچک","x-title:عنوان اصلی","x-email:ایمیل","x-telegram:تلگرام","x-phone:تماس","x-eitaa:ایتا","x-fl:عنوان سمت راست","x-fr:عنوان سمت چپ"].forEach(x=>{const [id,v]=x.split(":");field(id,v);});
+  title("#pushCtrls .group:nth-of-type(1)","پوش نوتیفیکیشن");title("#pushCtrls .group:nth-of-type(2)","ظاهر");
+  ["p-eyebrow:عنوان کوچک","p-title:عنوان اصلی","p-lead:توضیح صفحه","p-items:مزیت‌ها","p-price-label:متن قیمت","p-price:قیمت"].forEach(x=>{const [id,v]=x.split(":");field(id,v);});
+  title("#packagesCtrls .group:nth-of-type(1)","تنظیمات پکیج‌ها");title("#packagesCtrls .group:nth-of-type(2)","جدول‌های پکیج");title("#packagesCtrls .group:nth-of-type(3)","ظاهر");
+  field("k-eyebrow","عنوان کوچک");field("k-title","عنوان اصلی");field("k-rows","فرمت: عنوان پکیج | جمع قبل تخفیف | قیمت نهایی | صرفه‌جویی");
+  title(".controls .group:nth-last-of-type(3)","ترتیب صفحات");title(".controls .group:nth-last-of-type(2)","تم (مشترک با پروپوزال)");title(".controls .group:nth-last-of-type(1)","خروجی");
+  txt("#btn-resetorder","بازگشت به ترتیب پیش‌فرض");field("i-accent","رنگ تاکیدی (اختیاری)");txt("#btn-resetaccent","بازنشانی رنگ");txt("#btn-printall","چاپ کل پروپوزال (PDF)");txt("#btn-png","PNG صفحه فعلی");txt("#btn-print1","چاپ صفحه فعلی");txt("#btn-reset","بازنشانی تنظیمات");txt("#savedNote","تغییرات به‌صورت خودکار ذخیره می‌شود");txt(".tagpv","پیش‌نمایش زنده · صفحه‌ای که در حال ویرایش آنی");
+
+  const labelLead=(sel,value)=>document.querySelectorAll(sel).forEach(el=>{const target=el.closest('label')||el;if(target.childNodes.length)target.childNodes[0].nodeValue=value;});
+  const setNote=(sel,value)=>document.querySelectorAll(sel).forEach(el=>{el.textContent=value;});
+  labelLead('#c-frame','????? ????');labelLead('#c-halo','????? ???? ??? ???');labelLead('#c-showfooter','????? ????');
+  labelLead('#a-frame','????? ????');labelLead('#a-showfooter','????? ????');
+  labelLead('#s-showtotal','????? ??? ??????? ??');labelLead('#s-frame','????? ????');labelLead('#s-showfooter','????? ????');
+  labelLead('#w-frame','????? ????');labelLead('#w-showfooter','????? ????');
+  labelLead('#v-frame','????? ????');labelLead('#v-showfooter','????? ????');
+  labelLead('#r-frame','????? ????');labelLead('#r-showfooter','????? ????');
+  labelLead('#li-frame','????? ????');labelLead('#li-showfooter','????? ????');
+  labelLead('#b-frame','????? ????');labelLead('#b-showfooter','????? ????');
+  labelLead('#n-frame','????? ????');labelLead('#n-showfooter','????? ????');
+  labelLead('#x-frame','????? ????');labelLead('#x-showfooter','????? ????');
+  labelLead('#p-frame','????? ????');labelLead('#k-frame','????? ????');
+  labelLead('#s-female','?? ');txt('#lbl-f','??');txt('#lbl-m','???');
+  labelLead('#w-mobile','?????? ');txt('#m-name','??????');txt('#d-name','??????');
+  txt('#x-clearicons','??? ????????? ??????');
+  txt('[data-icon-upload="email"] span','?????? ????? ?????');field('x-emailicon','????? ?????');
+  txt('[data-icon-upload="telegram"] span','?????? ????? ??????');field('x-telegramicon','????? ??????');
+  txt('[data-icon-upload="phone"] span','?????? ????? ????');field('x-phoneicon','????? ????');
+  txt('[data-icon-upload="eitaa"] span','?????? ????? ????');field('x-eitaaicon','????? ????');
+  document.querySelectorAll('.sumnote').forEach(el=>{if(/[?]{2,}/.test(el.textContent))el.textContent='?? ???? ?? ?? ?? ?? ??? ???? ??.';});
+  const ageSum=document.getElementById('ageSum');if(ageSum)ageSum.textContent='';
+  document.querySelectorAll('.field label').forEach(label=>{label.childNodes.forEach(node=>{if(node.nodeType===3)node.nodeValue=node.nodeValue.replace('/ ???','/ ???').replace('???','????').replace('??','');});});
+})();
+</script>
+<script src="assets/js/config.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/utils.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/pages/cover-page.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/pages/stats-page.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/pages/site-page.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/pages/about-page.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/pages/services-page.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/pages/reportage-page.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/pages/linkintro-page.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/pages/backlinks-page.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/pages/adplaces-page.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/pages/banners-page.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/pages/contact-page.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/pages/push-page.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/pages/packages-page.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/pages/classic-pages.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/pages/formal-pages.js?v=stats-layout-redesign-37"></script>
+<script src="assets/js/app.js?v=stats-layout-redesign-37"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
