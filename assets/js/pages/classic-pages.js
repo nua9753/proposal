@@ -50,7 +50,7 @@ function renderClassicAll(){
     <div class="cl-stats-layout">
       <section class="cl-pv-hero"><span>${escapeHtml(cfg.site.pvLabel)}</span><b>${escapeHtml(cfg.site.pv)}</b><em>بازدید صفحه ماهانه سایت</em></section>
       <aside class="cl-stat-stack">
-        <div><span>ترکیب جنسیتی</span><b>${toFa(cfg.stats.female)}٪</b><em>${escapeHtml(cfg.stats.flabel)} / ${escapeHtml(cfg.stats.mlabel)} ${toFa(100-cfg.stats.female)}٪</em></div>
+        <div class="cl-gender"><span>ترکیب جنسیتی</span><div class="g-nums"><p class="g-f"><b>${toFa(cfg.stats.female)}٪</b><em>${escapeHtml(cfg.stats.flabel)}</em></p><p class="g-m"><b>${toFa(100-cfg.stats.female)}٪</b><em>${escapeHtml(cfg.stats.mlabel)}</em></p></div><i class="g-bar"><s style="width:${Math.max(0,Math.min(100,+cfg.stats.female||0))}%"></s></i></div>
         <div><span>${escapeHtml(cfg.site.usersLabel)}</span><b>${escapeHtml(cfg.site.users)}</b><em>${escapeHtml(cfg.site.articlesLabel)}: ${escapeHtml(cfg.site.articles)}</em></div>
         <div><span>اعتبار دامنه</span><b>${toFa(cfg.site.dr)} / ${toFa(cfg.site.da)}</b><em>${escapeHtml(cfg.site.drLabel)} / ${escapeHtml(cfg.site.daLabel)}</em></div>
       </aside>
@@ -76,8 +76,14 @@ function renderClassicAll(){
 
   classicEls.reportage.innerHTML=`
     ${classicHeader(cfg.reportage.eyebrow,cfg.reportage.title)}
-    <div class="cl-two">
-      <div class="cl-plans">${(cfg.reportage.plans||[]).map(p=>`<div class="cl-plan"><del>${escapeHtml(p.oldPrice)}</del><b>${escapeHtml(p.price)}</b><span>${escapeHtml(p.discount)}</span><p>${escapeHtml(p.title)}</p></div>`).join("")}</div>
+    ${(()=>{const t=cfg.reportage.triboon||DEFAULTS.reportage.triboon,k=cfg.reportage.bundle||DEFAULTS.reportage.bundle;
+      if(!t||!k)return `<div class="cl-two">
+      <div class="cl-plans">${(cfg.reportage.plans||[]).map(p=>`<div class="cl-plan"><del>${escapeHtml(p.oldPrice)}</del><b>${escapeHtml(p.price)}</b><span>${escapeHtml(p.discount)}</span><p>${escapeHtml(p.title)}</p></div>`).join("")}</div>`;
+      const tg=String(cfg.contact.telegram||"").replace(/^.*t\.me\//i,"").replace(/^@/,"");return `<div class="cl-two cl-rep">
+      <div class="cl-rep-col">
+        <a class="cl-triboon" href="${escapeHtml(t.url)}"><img src="${escapeHtml(t.logo)}" alt="تریبون"><div><h2>${escapeHtml(t.title)}</h2><p>${escapeHtml(t.text)}</p><span class="cl-rep-btn">${escapeHtml(t.cta)} <small>${escapeHtml(t.urlLabel||t.url)}</small></span></div></a>
+        <a class="cl-bundle" href="https://t.me/${escapeHtml(tg)}"><h2>${escapeHtml(k.title)}</h2><p>${escapeHtml(k.text)}</p><span class="cl-rep-btn alt">${escapeHtml(k.cta)} <small>${escapeHtml(cfg.contact.telegram)}</small></span></a>
+      </div>`;})()}
       <div class="cl-card"><h2>مشخصات انتشار</h2><ul>${classicList(cfg.reportage.specs)}</ul></div>
     </div>${classicFooter(6,"reportage")}`;
 

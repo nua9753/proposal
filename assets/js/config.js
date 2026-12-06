@@ -7,10 +7,10 @@ const THEMES={
   };
   const DEFAULTS={
     theme:"brass", accent:null, rateCardVersion:"official-rates-and-packages-2026-12-06-push-9.7m",
-    pageOrder:["cover","about","stats","services","reportage","linkIntro","backlinks","adPlaces","banners","banners2","contact","push","packages"],
-    pageEnabled:{cover:true,about:true,stats:true,services:true,reportage:true,linkIntro:true,backlinks:true,adPlaces:true,banners:true,banners2:true,contact:true,push:true,packages:true},
+    layoutVersion:"2026-12-06-triboon-no-packages", pageOrder:["cover","about","stats","services","reportage","backlinks","adPlaces","banners","banners2","push","contact","linkIntro","packages"],
+    pageEnabled:{cover:true,about:true,stats:true,services:true,reportage:true,linkIntro:false,backlinks:true,adPlaces:true,banners:true,banners2:true,contact:true,push:true,packages:false},
     cover:{eyebrow:"پروپوزال همکاری",title:"نمناک",subtitle:"باهم بیاید بسازیم روزها رو",
-      date:"تابستان ۱۴۰۵",version:"نسخه ۱٫۰",showFooter:true,showFrame:true,showHalo:true,logo:null,logoSize:138,logoBg:"",titleScale:1},
+      date:"تابستان ۱۴۰۵",version:"نسخه ۱٫۰",showFooter:true,showFrame:true,showHalo:true,logo:"assets/img/namnak-logo.png",logoSize:138,logoBg:"#ffffff",titleScale:1},
     stats:{eyebrow:"شناخت مخاطب",title:"آمار و دموگرافیک کاربران",showTotal:true,total:"ماهانه ٪٪۴٫۲ میلیون٪٪ کاربر یکتا",
       ageTitle:"توزیع سنی کاربران",cityTitle:"پراکندگی شهری",cityPresetVersion:"iran-populous-tehran-62",
       female:62,flabel:"زن",mlabel:"مرد",
@@ -35,7 +35,12 @@ const THEMES={
         {k:"seo",t:"سئو و لینک‌سازی",items:["رپورتاژ آگهی","لینک پرومکس","بک‌لینک","تولید محتوا"]},
         {k:"pr",t:"روابط عمومی",items:["خبر آگهی"]}],
       showFrame:true,showFooter:true,fl:"پروپوزال نمناک",fr:"صفحه ۵ از ۱۴"},
-    reportage:{eyebrow:"رپورتاژ",title:"تعرفه رپورتاژ آگهی",
+    reportage:{eyebrow:"رپورتاژ",title:"خرید رپورتاژ آگهی در نمناک",
+      triboon:{logo:"assets/img/triboon-logo.png",url:"https://triboon.net",urlLabel:"triboon.net",
+        title:"خرید تکی رپورتاژ از تریبون",
+        text:"رپورتاژ آگهی نمناک در پلتفرم تریبون عرضه می‌شود. قیمت به‌روز و شرایط انتشار را آنجا ببینید، استعلام بگیرید و سفارش ثبت کنید.",
+        cta:"استعلام قیمت و خرید در تریبون"},
+      bundle:{title:"خرید پکیجی",text:"برای خرید پکیجی رپورتاژ، یا ترکیب آن با بنر، همسان و پوش نوتیفیکیشن، مستقیم با تیم تبلیغات نمناک در ارتباط باشید.",cta:"هماهنگی با تیم نمناک"},
       plans:[
         {oldPrice:"۱۳,۷۰۰,۰۰۰ تومان",price:"۱۲,۰۰۰,۰۰۰ تومان",discount:"با تخفیف ویژه",title:"انتشار رپورتاژ با تگ کسب و کار (تگ تبلیغاتی)"},
         {oldPrice:"۱۷,۶۰۰,۰۰۰ تومان",price:"۱۵,۹۰۰,۰۰۰ تومان",discount:"با تخفیف ویژه",title:"انتشار رپورتاژ بدون تگ تبلیغاتی + ۲۴ ساعت\nنمایش در باکس ویژه برای بازدهی بیشتر"}
