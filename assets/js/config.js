@@ -6,7 +6,7 @@ const THEMES={
     ivory:{name:"عاجی ادیتوریال",bg1:"#F7F3EA",bg2:"#EFE9DB",bg3:"#F2EDE2",accent:"#8A6A2F",accentSoft:"#6b531f",text:"#1B1B17",muted:"#6B6457",frame:"rgba(138,106,47,.45)",halo:"rgba(138,106,47,.12)",sec:"#a8946a",sw:"linear-gradient(160deg,#F7F3EA,#EFE9DB)",dot:"#8A6A2F"},
   };
   const DEFAULTS={
-    theme:"brass", accent:null, rateCardVersion:"official-rates-and-packages-2026-12-06-push-9.7m",
+    theme:"brass", accent:null, rateCardVersion:"official-rates-2026-12-06-promax-call-no-H",
     layoutVersion:"2026-12-06-triboon-no-packages", pageOrder:["cover","about","stats","services","reportage","backlinks","adPlaces","banners","banners2","push","contact","linkIntro","packages"],
     pageEnabled:{cover:true,about:true,stats:true,services:true,reportage:true,linkIntro:false,backlinks:true,adPlaces:true,banners:true,banners2:true,contact:true,push:true,packages:false},
     cover:{eyebrow:"پروپوزال همکاری",title:"نمناک",subtitle:"باهم بیاید بسازیم روزها رو",
@@ -57,12 +57,12 @@ const THEMES={
       showFrame:true,showFooter:true,fl:"پروپوزال نمناک",fr:"صفحه ۷ از ۱۴"},
     backlinks:{eyebrow:"بک لینک‌ها",title:"تعرفه بک لینک‌ها",
       rows:[
-        {code:"F",place:"سایدبار صفحات داخلی مرتبط",follow:"فالو",price:"14,285,000"},
+        {code:"F",place:"سایدبار صفحات داخلی مرتبط",follow:"فالو",price:"14,250,000"},
         {code:"F",place:"سایدبار صفحه اصلی",follow:"فالو",price:"17,140,000"},
         {code:"J",place:"انتهای مطلب باکس زرد رنگ",follow:"فالو",price:"21,600,000"},
         {code:"J",place:"انتهای مطلب باکس زرد رنگ",follow:"نوفالو",price:"14,400,000"},
         {code:"K",place:"انتهای مطلب (عکس + متن)",follow:"نوفالو",price:"18,000,000"},
-        {code:"Promax",place:"لینک پرومکس",follow:"فالو",price:"30,000,000"}
+        {code:"Promax",place:"لینک پرومکس",follow:"فالو",price:"تماس بگیرید"}
       ],
       showFrame:true,showFooter:true,fl:"پروپوزال نمناک",fr:"صفحه ۸ از ۱۴"},
     adPlaces:{eyebrow:"جایگاه‌های تبلیغاتی",title:"مشاهده جزئیات جایگاه‌ها",
@@ -77,7 +77,6 @@ const THEMES={
         {name:"بنر B",desktop:"هدر تمام صفحات",mobile:"هدر تمام صفحات",price:"110,700,000"},
         {name:"بنر C",desktop:"سایدبار تمام صفحات",mobile:"صفحه بین ویژگی و همچنین بخوانید",price:"61,500,000"},
         {name:"بنر E",desktop:"میان مطلب تمام صفحات",mobile:"میان مطلب تمام صفحات",price:"174,000,000"},
-        {name:"همسان H",desktop:"باکس مطالب پیشنهادی",mobile:"باکس مطالب پیشنهادی",price:"55,000,000"},
         {name:"همسان G",desktop:"باکس ویژگی",mobile:"باکس ویژگی",price:"55,000,000"},
         {name:"همسان I",desktop:"باکس همچنین بخوانید",mobile:"باکس همچنین بخوانید",price:"16,500,000"}
       ],
