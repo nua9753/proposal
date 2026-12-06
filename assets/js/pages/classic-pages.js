@@ -36,6 +36,7 @@ function renderClassicAll(){
       <div class="cl-eyebrow">${escapeHtml(cfg.cover.eyebrow)}</div>
       <h1>${escapeHtml(cfg.cover.title)}</h1>
       <p>${escapeHtml(cfg.cover.subtitle)}</p>
+      ${cfg.cover.logo?`<div class="cl-band"><span>${escapeHtml(cfg.cover.date||"")}</span><span>${escapeHtml(cfg.cover.tagline||"")}</span></div>`:""}
       ${cfg.cover.showFooter===false?"":`<div class="cl-meta"><span>${escapeHtml(cfg.cover.date)}</span><span>${escapeHtml(cfg.cover.version)}</span></div>`}
     </div>${classicFooter(1,"cover")}`;
 
@@ -61,7 +62,7 @@ function renderClassicAll(){
     ${classicHeader(cfg.stats.eyebrow,cfg.stats.title)}
     <div class="cl-site4">
       <section><span>${escapeHtml(cfg.site.pvLabel)}</span><b>${escapeHtml(cfg.site.pv)}</b><em>میانگین بازدید صفحه در هر ماه</em></section>
-      <section><span>ترکیب جنسیتی مخاطبان</span><b>${toFa(f)}٪ <small>${escapeHtml(cfg.stats.flabel)}</small></b><em>${toFa(100-f)}٪ ${escapeHtml(cfg.stats.mlabel)}</em></section>
+      <section><span>ترکیب جنسیتی مخاطبان</span>${f>=50?`<b>${toFa(f)}٪ <small>${escapeHtml(cfg.stats.flabel)}</small></b><em>${toFa(100-f)}٪ ${escapeHtml(cfg.stats.mlabel)}</em>`:`<b>${toFa(100-f)}٪ <small>${escapeHtml(cfg.stats.mlabel)}</small></b><em>${toFa(f)}٪ ${escapeHtml(cfg.stats.flabel)}</em>`}</section>
       <section><span>اعتبار دامنه</span><b>${toFa(cfg.site.dr)} <small>${escapeHtml(cfg.site.drLabel)}</small></b><em>${toFa(cfg.site.da)} ${escapeHtml(cfg.site.daLabel)}</em></section>
     </div>${classicFooter(3,"stats")}`;
   } else
