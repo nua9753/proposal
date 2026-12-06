@@ -897,6 +897,7 @@ function applyTheme(){
         cfg.pageOrder=clone(DEFAULTS.pageOrder);
         cfg.pageEnabled=clone(DEFAULTS.pageEnabled);
         cfg.reportage.title=DEFAULTS.reportage.title;
+        cfg.stats.title=DEFAULTS.stats.title;cfg.stats.eyebrow=DEFAULTS.stats.eyebrow;
         if(!cfg.cover.logo){cfg.cover.logo=DEFAULTS.cover.logo;cfg.cover.logoBg=DEFAULTS.cover.logoBg;}
         migratedAbout=true;
       }
