@@ -7,14 +7,14 @@ const THEMES={
     star:{name:"ستاره بنفش",bg1:"#160820",bg2:"#2b1240",bg3:"#0d0614",accent:"#c084fc",accentSoft:"#ead6ff",text:"#fbf7ff",muted:"#bba7cc",frame:"rgba(192,132,252,.42)",halo:"rgba(192,132,252,.22)",sec:"#f0abfc",sw:"linear-gradient(160deg,#2b1240,#0d0614)",dot:"#c084fc"},
   };
   const DEFAULTS={
-    theme:"star", accent:null, rateCardVersion:"setareh-official-rates-xlsx-2026-07-06",
-    pageOrder:["cover","about","stats","services","reportage","linkIntro","backlinks","adPlaces","banners","banners2","contact","push","packages"],
-    pageEnabled:{cover:true,about:true,stats:true,services:true,reportage:true,linkIntro:true,backlinks:true,adPlaces:true,banners:true,banners2:true,contact:true,push:true,packages:true},
-    cover:{eyebrow:"پروپوزال همکاری",title:"ستاره",subtitle:"باهم بیاید بسازیم روزها رو",
-      date:"تابستان ۱۴۰۵",version:"نسخه ۱٫۰",showFooter:true,showFrame:true,showHalo:true,logo:null,logoSize:138,logoBg:"",titleScale:1},
-    stats:{eyebrow:"شناخت مخاطب",title:"آمار و دموگرافیک کاربران",showTotal:true,total:"ماهانه ٪٪۴٫۲ میلیون٪٪ کاربر یکتا",
+    theme:"star", accent:null, rateCardVersion:"setareh-rates-2026-12-06-v1",
+    layoutVersion:"2026-12-06-setareh-v2", pageOrder:["cover","about","stats","services","reportage","backlinks","adPlaces","banners","banners2","push","contact","linkIntro","packages"],
+    pageEnabled:{cover:true,about:true,stats:true,services:true,reportage:true,linkIntro:false,backlinks:true,adPlaces:true,banners:true,banners2:true,contact:true,push:true,packages:false},
+    cover:{eyebrow:"پروپوزال همکاری",title:"ستاره",subtitle:"روشن‌ترین جایگاه برای برند شما",
+      date:"پاییز ۱۴۰۵",tagline:"تبلیغات بنری · همسان · پوش نوتیفیکیشن · رپورتاژ",version:"نسخه ۱٫۰",showFooter:true,showFrame:true,showHalo:true,logo:"assets/img/setareh-logo.png",logoSize:138,logoBg:"#ffffff",titleScale:1},
+    stats:{eyebrow:"ستاره در یک نگاه",title:"اطلاعات سایت",simple:true,showTotal:true,total:"ماهانه ٪٪۴٫۲ میلیون٪٪ کاربر یکتا",
       ageTitle:"توزیع سنی کاربران",cityTitle:"پراکندگی شهری",cityPresetVersion:"iran-populous-tehran-62",
-      female:62,flabel:"زن",mlabel:"مرد",
+      female:71,flabel:"زن",mlabel:"مرد",
       ages:[{l:"۱۸–۲۴",v:21},{l:"۲۵–۳۴",v:38},{l:"۳۵–۴۴",v:24},{l:"۴۵–۵۴",v:12},{l:"+۵۵",v:5}],
       cities:[{l:"تهران",v:62},{l:"مشهد",v:10},{l:"اصفهان",v:7},{l:"کرج",v:6},{l:"شیراز",v:5},{l:"تبریز",v:4},{l:"قم",v:3},{l:"اهواز",v:3}],
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۳ از ۱۴"},
@@ -22,26 +22,30 @@ const THEMES={
       users:"۴٫۲ میلیون",usersLabel:"کاربر فعال ماهانه",
       pv:"۱۲٫۵ میلیون",pvLabel:"بازدید صفحه ماهانه",
       articles:"۸۵٬۰۰۰+",articlesLabel:"مقاله منتشرشده",
-      dr:74,drLabel:"DR",da:68,daLabel:"DA",
+      dr:74,drLabel:"DR",da:66,daLabel:"DA",
       mobile:78,mobileLabel:"موبایل",desktopLabel:"دسکتاپ",
       cats:[{l:"سبک زندگی",v:24},{l:"سلامت و پزشکی",v:21},{l:"آشپزی",v:18},{l:"زیبایی و مد",v:15},{l:"سرگرمی",v:12},{l:"گردشگری",v:10}],
+      showUsers:false,
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۴ از ۱۴"},
-    about:{eyebrow:"درباره ما",title:"ستاره؛ پل مطمئن برندها به مخاطب فارسی‌زبان",
-      body:"ستاره از سال ۱۳۹۱ با تولید محتوای کاربردی و پاسخ‌محور، به بخشی قابل اعتماد از روزمره کاربران فارسی‌زبان تبدیل شده است؛ رسانه‌ای که مخاطب برای تصمیم، یادگیری و کشف موضوعات تازه به آن رجوع می‌کند.\nامروز با بیش از ۳۵ میلیون بازدید ماهانه و تحریریه‌ای متخصص، ستاره فرصت دیده‌شدن هدفمند را برای برندها فراهم می‌کند؛ جایی که پیام تبلیغاتی در کنار محتوای معتبر، طبیعی‌تر و اثرگذارتر دیده می‌شود.",
-      facts:[{n:"١٣٩١",d:"سال آغاز فعالیت"},{n:"١۴ سال",d:"فعالیت مستمر"},{n:"+٣٥ میلیون",d:"بازدید ماهانه"},{n:"۱۵ رسانه",d:"در میان پربازدیدهای وب فارسی"}],
+    about:{eyebrow:"درباره ما",modern:true,title:"ستاره؛ پل مطمئن برندها به مخاطب فارسی‌زبان",
+      body:"رسانه ستاره از سال ۱۳۹۳ فعالیت خود را در فضای وب فارسی آغاز کرده است و به‌عنوان یکی از ۲۰ سایت منتخب در این حوزه، جایگاه ویژه‌ای در میان مخاطبان فارسی‌زبان دارد.\nاین مجله اینترنتی با تولید محتوای متنوع و به‌روز در دسته‌بندی‌های مختلف از جمله دین و مذهب، آشپزی، آرایش و زیبایی، سرگرمی و دیگر موضوعات پرطرفدار، توانسته است جمعی بزرگ از مخاطبان همیشگی را جذب کند.",
+      facts:[{n:"۱۳۹۳",d:"سال آغاز فعالیت"},{n:"۱۲ سال",d:"فعالیت مستمر"},{n:"+۱۲ میلیون",d:"بازدید ماهانه"},{n:"۲۵ رسانه اول",d:"در میان پربازدیدهای وب فارسی"}],
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۲ از ۱۴"},
     services:{eyebrow:"خدمات ما",title:"خدمات ستاره به کسب و کارها",rootLabel:"خدمات ستاره",
-      note:"راهکارهای رسانه‌ای، محتوایی و تبلیغاتی برای اتصال برندها به مخاطبان هدف",
+      note:"راهکارهای رسانه‌ای، محتوایی و تبلیغاتی برای اتصال برندها به مخاطبان هدف",simple:true,
       groups:[{k:"direct",t:"تبلیغات مستقیم",items:["پوش نوتیفیکیشن","تبلیغات کلیکی","جایگاه همسان","جایگاه بنری"]},
         {k:"seo",t:"سئو و لینک‌سازی",items:["رپورتاژ آگهی","لینک پرومکس","بک‌لینک","تولید محتوا"]},
         {k:"pr",t:"روابط عمومی",items:["خبر آگهی"]}],
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۵ از ۱۴"},
-    reportage:{eyebrow:"رپورتاژ",title:"تعرفه رپورتاژ آگهی",
+    reportage:{eyebrow:"رپورتاژ",title:"خرید رپورتاژ آگهی در ستاره",
+      triboon:{logo:"assets/img/triboon-logo.png",url:"https://triboon.net",urlLabel:"triboon.net",title:"خرید تکی رپورتاژ از تریبون",
+        text:"رپورتاژ آگهی ستاره در پلتفرم تریبون عرضه می‌شود. قیمت به‌روز و شرایط انتشار را آنجا ببینید، استعلام بگیرید و سفارش ثبت کنید.",cta:"استعلام قیمت و خرید در تریبون"},
+      bundle:{title:"خرید پکیجی",text:"برای خرید پکیجی رپورتاژ، یا ترکیب آن با بنر، همسان و پوش نوتیفیکیشن، مستقیم با تیم تبلیغات ستاره در ارتباط باشید.",cta:"هماهنگی با تیم ستاره"},
       plans:[
         {oldPrice:"۸,۴۳۸,۰۰۰ تومان",price:"۸,۴۳۸,۰۰۰ تومان",discount:"نرخ رسمی",title:"انتشار رپورتاژ با تگ کسب و کار (تگ تبلیغاتی)"},
         {oldPrice:"۱۰,۹۱۳,۰۰۰ تومان",price:"۱۰,۹۱۳,۰۰۰ تومان",discount:"نرخ رسمی",title:"انتشار رپورتاژ بدون تگ تبلیغاتی + ۲۴ ساعت\nنمایش در باکس ویژه برای بازدهی بیشتر"}
       ],
-      specs:["تعداد لینک فالو یا نوفالو: ۳ لینک","تعداد تصاویر: حداکثر ۳","تعداد مجاز کلمات: حداکثر ۹۰۰ کلمه","محل انتشار: دسته‌بندی مرتبط","انتشار در کانال تلگرام ستاره","نمایش در سایدبار باکس همچنین بخوانید به مدت ۱۲ ساعت"],
+      specs:["تعداد لینک فالو یا نوفالو: ۴ لینک","تعداد تصاویر: حداکثر ۶","تعداد مجاز کلمات: حداکثر ۱۲۰۰ کلمه","محل انتشار: دسته‌بندی مرتبط","انتشار در کانال تلگرام ستاره","نمایش در صفحه اصلی و مطالب جذاب به مدت ۱۲ ساعت"],
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۶ از ۱۴"},
     linkIntro:{eyebrow:"سئو و لینک‌سازی",title:"رپورتاژ، بک‌لینک و لینک پرومکس",
       sections:[
@@ -52,12 +56,11 @@ const THEMES={
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۷ از ۱۴"},
     backlinks:{eyebrow:"بک لینک‌ها",title:"تعرفه بک لینک‌ها",
       rows:[
-        {code:"F",place:"سایدبار صفحات داخلی مرتبط",follow:"فالو",price:"7,560,000"},
-        {code:"F",place:"سایدبار صفحه اصلی",follow:"فالو",price:"10,750,000"},
+        {code:"F",place:"سایدبار صفحات داخلی مرتبط",follow:"فالو",price:"7,500,000"},
         {code:"J",place:"انتهای مطلب باکس بنفش رنگ",follow:"فالو",price:"18,000,000"},
         {code:"J",place:"انتهای مطلب باکس بنفش رنگ",follow:"نوفالو",price:"12,000,000"},
         {code:"K",place:"انتهای مطلب (عکس + متن)",follow:"فالو",price:"19,000,000"},
-        {code:"Promax",place:"لینک پرومکس",follow:"فالو",price:"4,000,000"}
+        {code:"Promax",place:"لینک پرومکس",follow:"فالو",price:"تماس بگیرید"}
       ],
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۸ از ۱۴"},
     adPlaces:{eyebrow:"جایگاه‌های تبلیغاتی",title:"مشاهده جزئیات جایگاه‌ها",
@@ -78,14 +81,14 @@ const THEMES={
       ],
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۱۰ از ۱۴",fr2:"صفحه ۱۱ از ۱۴"},
     contact:{eyebrow:"اطلاعات ما",title:"راه‌های ارتباطی با ستاره",
-      email:"namnak.com@gmail.com",telegram:"@namnak_com",phone:"09966159839",eitaa:"@nsadvertise",
+      email:"ads.setare.com@gmail.com",telegram:"@setare_site",phone:"09966159839",eitaa:"@nsadvertise",
       icons:{email:"",telegram:"",phone:"",eitaa:""},
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۱۲ از ۱۴"},
     push:{eyebrow:"تبلیغات مستقیم",title:"پوش نوتیفیکیشن",
       lead:"نمایش مستقیم پیام تبلیغاتی از طریق ارسال نوتیفیکیشن روی موبایل یا مرورگر کاربران",
       items:["اطلاع‌رسانی سریع و مستقیم","مناسب برای کمپین‌های تخفیف و معرفی محصول","جذب فوری ترافیک"],
-      priceLabel:"هزینه ارسال پوش نوتیفیکیشن برای ۴.۵ میلیون کاربر ستاره",
-      price:"۷,۸۰۰,۰۰۰ تومان",
+      priceLabel:"هزینه هر ارسال پوش نوتیفیکیشن برای کاربران ستاره",
+      price:"۵,۹۲۸,۰۰۰ تومان",
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۱۳ از ۱۴"},
     packages:{eyebrow:"پیشنهاد همکاری",title:"پکیج‌های پیشنهادی تبلیغات و سئو",
       note:"برای دریافت پکیج اختصاصی متناسب با هدف کمپین، در تلگرام پیام بدهید.",
@@ -109,7 +112,7 @@ const THEMES={
 window.APP_ID="setareh-proposal";
 window.BACKUP_SCHEMA="setareh-proposal-backup-v1";
 window.BACKUP_PREFIX="setareh-proposal";
-const KEY="setareh-proposal-v1";
+const KEY="setareh-proposal-v2";
 const clone=o=>JSON.parse(JSON.stringify(o));
 let cfg=clone(DEFAULTS);
 const FA="۰۱۲۳۴۵۶۷۸۹"; const toFa=n=>String(n).replace(/[0-9]/g,d=>FA[d]);
