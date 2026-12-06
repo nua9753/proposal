@@ -1069,3 +1069,33 @@
   .classic-reportage .cl-rep-btn{padding:5px 10px;font-size:10.5px;white-space:nowrap}
   .classic-reportage .cl-rep-btn small{display:inline;font-size:9.5px}
   .classic-reportage .cl-card ul{line-height:1.75}
+
+  /* round 3: logo, stats, services, reportage alignment (Namnak only) */
+  body:not(.setareh-proposal) .cl-logo.has-img{border-radius:14px;border:1px solid #d8dde2;background:#fff;width:132px;height:62px;padding:0}
+  body:not(.setareh-proposal) .cl-logo.has-img img{padding:8px 10px;object-fit:contain}
+  body:not(.setareh-proposal) .cl-logo.big.has-img{width:300px;height:150px;border-radius:22px;border:0;box-shadow:0 14px 36px rgba(0,0,0,.22);margin:0 auto 26px}
+  body:not(.setareh-proposal) .cl-logo.big.has-img img{padding:18px 22px}
+  .classic-stats .cl-stat-stack.two{grid-template-rows:1.25fr 1fr}
+  .classic-stats .cl-stat-stack.two .cl-gender b{font-size:22px}
+  .classic-stats .cl-stat-stack.two .cl-gender em{font-size:11.5px}
+  .classic-stats .cl-stat-stack.two .cl-gender .g-nums p{padding:6px 0}
+  .classic-stats .cl-stat-stack.two .cl-gender .g-bar{height:8px}
+  .classic-stats .cl-stat-stack.two > div:last-child{display:flex;flex-direction:column;justify-content:center}
+  .classic-stats .cl-stat-stack.two > div:last-child b{font-size:22px}
+  .cl-svc-lead{margin:0 0 18px;color:#52606b;font-size:13px;line-height:1.8}
+  .cl-svc-simple{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid #d8dde2}
+  .cl-svc-simple section{display:grid;grid-template-columns:150px 1fr;align-items:center;gap:16px;padding:16px 4px;border-bottom:1px solid #d8dde2}
+  .cl-svc-simple h2{margin:0;font-size:15px;color:#0b7b7b;font-weight:900}
+  .cl-svc-simple p{margin:0;font-size:13px;color:#2b333a;line-height:1.8}
+  .cl-svc-simple p i{font-style:normal;color:#9aa6b0;margin:0 9px}
+  .classic-reportage .cl-rep-col{grid-template-rows:1fr 1fr}
+  .classic-reportage .cl-rep-card{display:flex !important;flex-direction:column;justify-content:space-between;gap:8px;align-items:stretch !important}
+  .classic-reportage .cl-rep-top{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center}
+  .classic-reportage .cl-rep-logo{width:96px;height:46px;border-radius:8px;display:grid;place-items:center;overflow:hidden;background:#fff;border:1px solid #d8dde2}
+  .classic-reportage .cl-rep-logo.tri{background:#ce1640;border-color:#ce1640}
+  .classic-reportage .cl-rep-logo img{width:100%;height:100%;object-fit:contain;padding:4px 6px;border-radius:0}
+  .classic-reportage .cl-rep-logo.nam b{font-family:"Lalezar";color:#0b7b7b;font-size:26px}
+  .classic-reportage .cl-rep-card p{margin:0}
+  .classic-reportage .cl-rep-btn{align-self:center;width:260px;text-align:center;box-sizing:border-box}
+  .classic-stats .cl-stat-stack .cl-gender .g-nums{border:0;padding:0;background:none;border-radius:0;overflow:visible}
+  .classic-stats .cl-stat-stack.two .cl-gender{justify-content:center;gap:10px}
