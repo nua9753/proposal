@@ -368,3 +368,16 @@ body.setareh-proposal .fifth-about .f5-about article{
   background:rgba(124,58,237,.68);
   border-color:rgba(124,58,237,.28);
 }
+
+/* ===== 2026-12 redesign (shared with Namnak), Setareh colours ===== */
+body.setareh-proposal .classic-page.classic-cover:has(.cl-logo.has-img){background:radial-gradient(60% 55% at 12% 8%,rgba(124,58,237,.07),transparent 70%),radial-gradient(45% 45% at 92% 82%,rgba(219,39,119,.08),transparent 70%),linear-gradient(180deg,#fefcff,#f6f2fb)}
+body.setareh-proposal .classic-page.classic-cover:has(.cl-logo.has-img)::before{border-color:rgba(124,58,237,.18)}
+body.setareh-proposal .classic-page.classic-cover:has(.cl-logo.has-img)::after{background:#5b21b6;box-shadow:inset 0 3px 0 #db2777}
+body.setareh-proposal .classic-cover:has(.cl-logo.has-img) .cl-eyebrow{color:#5b21b6 !important}
+body.setareh-proposal .classic-cover:has(.cl-logo.has-img) .cl-eyebrow::before,body.setareh-proposal .classic-cover:has(.cl-logo.has-img) .cl-eyebrow::after{background:#db2777}
+body.setareh-proposal .classic-cover .cl-logo.big.has-img{background:transparent;border:0}
+body.setareh-proposal .classic-cover .cl-logo.big.has-img img{filter:drop-shadow(0 10px 18px rgba(91,33,182,.18))}
+body.setareh-proposal .cl-logo.has-img{background:#fff;border-color:#e4dcf2}
+body.setareh-proposal .cl-site4 b,body.setareh-proposal .cl-about3 .ab-list b,body.setareh-proposal .cl-svc-simple h2{color:#6d28d9}
+body.setareh-proposal .cl-rep-btn.alt{background:#6d28d9}
+body.setareh-proposal .classic-reportage .cl-rep-logo.nam{background:#fff}

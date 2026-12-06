@@ -26,7 +26,7 @@ function applyTheme(){
   /* ---- state & mounting ---- */
   let currentTab="show3", currentPage="cover";
   const EDIT_PAGES=["cover","about","stats","site","services","reportage","linkIntro","backlinks","adPlaces","banners","banners2","contact","push","packages"];
-  const PAGES=["cover","about","stats","services","reportage","linkIntro","backlinks","adPlaces","banners","banners2","contact","push","packages"];
+  const PAGES=["cover","about","stats","services","reportage","backlinks","adPlaces","banners","banners2","push","contact","linkIntro","packages"];
   const PAGE_LABELS={cover:"کاور",about:"درباره ما",stats:"آمار و دموگرافیک",site:"آمار و اعتبار وبسایت",services:"خدمات ما",reportage:"رپورتاژ",linkIntro:"بک‌لینک و پرومکس",backlinks:"بک لینک‌ها",adPlaces:"جزئیات جایگاه‌ها",banners:"بنرها",banners2:"همسان‌ها",contact:"اطلاعات ما",push:"پوش نوتیفیکیشن",packages:"پکیج‌ها"};
   function normalizedPageOrder(){
     const saved=Array.isArray(cfg.pageOrder)?cfg.pageOrder:[];
@@ -305,8 +305,8 @@ function applyTheme(){
     document.querySelectorAll(".page-order-row").forEach(x=>x.classList.remove("dragging","drag-over"));
   });
   document.getElementById("btn-resetorder").addEventListener("click",()=>{
-    cfg.pageEnabled=Object.fromEntries(PAGES.map(p=>[p,true]));
-    commitPageOrder(PAGES.slice());
+    cfg.pageEnabled=clone(DEFAULTS.pageEnabled);
+    commitPageOrder(DEFAULTS.pageOrder.slice());
   });
 
   /* theme chips */
@@ -892,6 +892,26 @@ function applyTheme(){
       }
       cfg.banners.rows=(d.banners&&d.banners.rows)||clone(DEFAULTS.banners.rows);
       cfg.about.facts=(d.about&&d.about.facts)||clone(DEFAULTS.about.facts);
+      if(KEY==="tezt-cloud-proposal-v1"&&d.layoutVersion!==DEFAULTS.layoutVersion){
+        cfg.layoutVersion=DEFAULTS.layoutVersion;
+        cfg.pageOrder=clone(DEFAULTS.pageOrder);
+        cfg.pageEnabled=clone(DEFAULTS.pageEnabled);
+        cfg.reportage.title=DEFAULTS.reportage.title;
+        cfg.stats.title=DEFAULTS.stats.title;cfg.stats.eyebrow=DEFAULTS.stats.eyebrow;
+        if(!cfg.cover.logo){cfg.cover.logo=DEFAULTS.cover.logo;cfg.cover.logoBg=DEFAULTS.cover.logoBg;}
+        migratedAbout=true;
+      }
+      if(KEY==="tezt-cloud-proposal-v1"){
+        if(["۱۲٫۵ میلیون","۳۰ میلیون","۴۱ میلیون"].includes(cfg.site.pv)){cfg.site.pv=DEFAULTS.site.pv;migratedAbout=true;}
+        if(cfg.push.priceLabel==="هزینه ارسال پوش نوتیفیکیشن برای ۴.۵ میلیون کاربر نمناک"){cfg.push.priceLabel=DEFAULTS.push.priceLabel;migratedAbout=true;}
+        if(+cfg.site.da===68){cfg.site.da=DEFAULTS.site.da;migratedAbout=true;}
+        if(+cfg.stats.female===62){cfg.stats.female=DEFAULTS.stats.female;migratedAbout=true;}
+        if(cfg.cover.date==="تابستان ۱۴۰۵"){cfg.cover.date=DEFAULTS.cover.date;migratedAbout=true;}
+        if(cfg.cover.subtitle==="باهم بیاید بسازیم روزها رو"){cfg.cover.subtitle=DEFAULTS.cover.subtitle;migratedAbout=true;}
+        if(/بیش از (۳۰|۴۰) میلیون بازدید ماهانه/.test(String(cfg.about.body||""))){cfg.about.body=cfg.about.body.replace(/بیش از (۳۰|۴۰) میلیون بازدید ماهانه/,"بیش از ۳۵ میلیون بازدید ماهانه");migratedAbout=true;}
+        
+        (cfg.about.facts||[]).forEach(f=>{if(f&&["+٣٥ میلیون","+۳۰ میلیون","+۴۰ میلیون"].includes(f.n)){f.n="+۳۵ میلیون";migratedAbout=true;}});
+      }
       cfg.services.groups=(d.services&&d.services.groups)||clone(DEFAULTS.services.groups);
       const migratedRates=applyCurrentRateCard(d.rateCardVersion);
       if(migratedRates||migratedAbout){await backupStored();await setStored(JSON.stringify(cfg));}

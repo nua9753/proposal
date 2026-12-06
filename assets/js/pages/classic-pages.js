@@ -13,11 +13,12 @@ classicOrder.forEach(classicPage);
 function classicLogo(){
   return cfg.cover.logo?`<img src="${cfg.cover.logo}" alt="logo">`:`<span>ن</span>`;
 }
+function classicLogoCls(){return cfg.cover.logo?" has-img":"";}
 function classicList(items){
   return (items||[]).map(x=>`<li>${escapeHtml(x)}</li>`).join("");
 }
 function classicHeader(label,title,showLogo){
-  return `<div class="cl-head ${showLogo?"":"no-logo"}"><div><div class="cl-eyebrow">${escapeHtml(label||"")}</div><h1>${escapeHtml(title||"")}</h1></div>${showLogo?`<div class="cl-logo">${classicLogo()}</div>`:""}</div>`;
+  return `<div class="cl-head ${showLogo?"":"no-logo"}"><div><div class="cl-eyebrow">${escapeHtml(label||"")}</div><h1>${escapeHtml(title||"")}</h1></div>${showLogo?`<div class="cl-logo${classicLogoCls()}">${classicLogo()}</div>`:""}</div>`;
 }
 function classicLinkBadge(s){
   return s.k==="reportage"?"AD":s.k==="promax"?"PX":"BL";
@@ -31,13 +32,23 @@ function classicFooter(n,key){
 function renderClassicAll(){
   classicEls.cover.innerHTML=`
     <div class="cl-cover">
-      <div class="cl-logo big">${classicLogo()}</div>
+      <div class="cl-logo big${classicLogoCls()}">${classicLogo()}</div>
       <div class="cl-eyebrow">${escapeHtml(cfg.cover.eyebrow)}</div>
       <h1>${escapeHtml(cfg.cover.title)}</h1>
       <p>${escapeHtml(cfg.cover.subtitle)}</p>
+      ${cfg.cover.logo?`<div class="cl-band"><span>${escapeHtml(cfg.cover.date||"")}</span><span>${escapeHtml(cfg.cover.tagline||"")}</span></div>`:""}
       ${cfg.cover.showFooter===false?"":`<div class="cl-meta"><span>${escapeHtml(cfg.cover.date)}</span><span>${escapeHtml(cfg.cover.version)}</span></div>`}
     </div>${classicFooter(1,"cover")}`;
 
+  if(cfg.about.modern){
+    const paras=String(cfg.about.body||"").split(/\n+/).filter(Boolean);
+    classicEls.about.innerHTML=`
+    ${classicHeader(cfg.about.eyebrow,cfg.about.title)}
+    <div class="cl-about3">
+      <div class="ab-text">${paras.map(p=>`<p>${escapeHtml(p)}</p>`).join("")}</div>
+      <div class="ab-list">${(cfg.about.facts||[]).map(f=>`<div><b>${escapeHtml(f.n)}</b><span>${escapeHtml(f.d)}</span></div>`).join("")}</div>
+    </div>${classicFooter(2,"about")}`;
+  } else
   classicEls.about.innerHTML=`
     ${classicHeader(cfg.about.eyebrow,cfg.about.title)}
     <div class="cl-two">
@@ -45,13 +56,23 @@ function renderClassicAll(){
       <div class="cl-facts">${(cfg.about.facts||[]).map(f=>`<div><b>${escapeHtml(f.n)}</b><span>${escapeHtml(f.d)}</span></div>`).join("")}</div>
     </div>${classicFooter(2,"about")}`;
 
+  if(cfg.stats.simple){
+    const f=Math.max(0,Math.min(100,+cfg.stats.female||0));
+    classicEls.stats.innerHTML=`
+    ${classicHeader(cfg.stats.eyebrow,cfg.stats.title)}
+    <div class="cl-site4">
+      <section><span>${escapeHtml(cfg.site.pvLabel)}</span><b>${escapeHtml(cfg.site.pv)}</b><em>میانگین بازدید صفحه در هر ماه</em></section>
+      <section><span>ترکیب جنسیتی مخاطبان</span>${f>=50?`<b>${toFa(f)}٪ <small>${escapeHtml(cfg.stats.flabel)}</small></b><em>${toFa(100-f)}٪ ${escapeHtml(cfg.stats.mlabel)}</em>`:`<b>${toFa(100-f)}٪ <small>${escapeHtml(cfg.stats.mlabel)}</small></b><em>${toFa(f)}٪ ${escapeHtml(cfg.stats.flabel)}</em>`}</section>
+      <section><span>اعتبار دامنه</span>${cfg.site.dr?`<b>${toFa(cfg.site.dr)} <small>${escapeHtml(cfg.site.drLabel)}</small></b><em>${toFa(cfg.site.da)} ${escapeHtml(cfg.site.daLabel)}</em>`:`<b>${toFa(cfg.site.da)} <small>${escapeHtml(cfg.site.daLabel)}</small></b><em>${cfg.site.spam?`${escapeHtml(cfg.site.spamLabel||"")} ${escapeHtml(cfg.site.spam)}`:""}</em>`}</section>
+    </div>${classicFooter(3,"stats")}`;
+  } else
   classicEls.stats.innerHTML=`
     ${classicHeader(cfg.stats.eyebrow,cfg.stats.title)}
     <div class="cl-stats-layout">
       <section class="cl-pv-hero"><span>${escapeHtml(cfg.site.pvLabel)}</span><b>${escapeHtml(cfg.site.pv)}</b><em>بازدید صفحه ماهانه سایت</em></section>
-      <aside class="cl-stat-stack">
-        <div><span>ترکیب جنسیتی</span><b>${toFa(cfg.stats.female)}٪</b><em>${escapeHtml(cfg.stats.flabel)} / ${escapeHtml(cfg.stats.mlabel)} ${toFa(100-cfg.stats.female)}٪</em></div>
-        <div><span>${escapeHtml(cfg.site.usersLabel)}</span><b>${escapeHtml(cfg.site.users)}</b><em>${escapeHtml(cfg.site.articlesLabel)}: ${escapeHtml(cfg.site.articles)}</em></div>
+      <aside class="cl-stat-stack${cfg.site.showUsers===false?" two":""}">
+        <div class="cl-gender"><span>ترکیب جنسیتی</span><div class="g-nums"><p class="g-f"><b>${toFa(cfg.stats.female)}٪</b><em>${escapeHtml(cfg.stats.flabel)}</em></p><p class="g-m"><b>${toFa(100-cfg.stats.female)}٪</b><em>${escapeHtml(cfg.stats.mlabel)}</em></p></div><i class="g-bar"><s style="width:${Math.max(0,Math.min(100,+cfg.stats.female||0))}%"></s></i></div>
+        ${cfg.site.showUsers===false?"":`<div><span>${escapeHtml(cfg.site.usersLabel)}</span><b>${escapeHtml(cfg.site.users)}</b><em>${escapeHtml(cfg.site.articlesLabel)}: ${escapeHtml(cfg.site.articles)}</em></div>`}
         <div><span>اعتبار دامنه</span><b>${toFa(cfg.site.dr)} / ${toFa(cfg.site.da)}</b><em>${escapeHtml(cfg.site.drLabel)} / ${escapeHtml(cfg.site.daLabel)}</em></div>
       </aside>
       <section class="cl-age-panel"><h2>${escapeHtml(cfg.stats.ageTitle||"توزیع سنی کاربران")}</h2><div class="cl-bars">${(cfg.stats.ages||[]).map(a=>`<span><strong>${toFa(a.v)}٪</strong><i style="height:${Math.max(5,+a.v||0)}%"></i><em>${escapeHtml(a.l)}</em></span>`).join("")}</div></section>
@@ -71,13 +92,20 @@ function renderClassicAll(){
 
   classicEls.services.innerHTML=`
     ${classicHeader(cfg.services.eyebrow,cfg.services.title)}
-    <div class="cl-grid three">${(cfg.services.groups||[]).map(g=>`<div class="cl-card"><h2>${escapeHtml(g.t)}</h2><ul>${classicList(g.items)}</ul></div>`).join("")}</div>
-    <div class="cl-note">${escapeHtml(cfg.services.note)}</div>${classicFooter(5,"services")}`;
+    ${cfg.services.simple?`<p class="cl-svc-lead">${escapeHtml(cfg.services.note)}</p>
+    <div class="cl-svc-simple">${(cfg.services.groups||[]).map(g=>`<section><h2>${escapeHtml(g.t)}</h2><p>${(g.items||[]).map(escapeHtml).join("<i>·</i>")}</p></section>`).join("")}</div>`:`<div class="cl-grid three">${(cfg.services.groups||[]).map(g=>`<div class="cl-card"><h2>${escapeHtml(g.t)}</h2><ul>${classicList(g.items)}</ul></div>`).join("")}</div>
+    <div class="cl-note">${escapeHtml(cfg.services.note)}</div>`}${classicFooter(5,"services")}`;
 
   classicEls.reportage.innerHTML=`
     ${classicHeader(cfg.reportage.eyebrow,cfg.reportage.title)}
-    <div class="cl-two">
-      <div class="cl-plans">${(cfg.reportage.plans||[]).map(p=>`<div class="cl-plan"><del>${escapeHtml(p.oldPrice)}</del><b>${escapeHtml(p.price)}</b><span>${escapeHtml(p.discount)}</span><p>${escapeHtml(p.title)}</p></div>`).join("")}</div>
+    ${(()=>{const t=cfg.reportage.triboon||DEFAULTS.reportage.triboon,k=cfg.reportage.bundle||DEFAULTS.reportage.bundle;
+      if(!t||!k)return `<div class="cl-two">
+      <div class="cl-plans">${(cfg.reportage.plans||[]).map(p=>`<div class="cl-plan"><del>${escapeHtml(p.oldPrice)}</del><b>${escapeHtml(p.price)}</b><span>${escapeHtml(p.discount)}</span><p>${escapeHtml(p.title)}</p></div>`).join("")}</div>`;
+      const tg=String(cfg.contact.telegram||"").replace(/^.*t\.me\//i,"").replace(/^@/,"");return `<div class="cl-two cl-rep">
+      <div class="cl-rep-col">
+        <a class="cl-rep-card cl-triboon" href="${escapeHtml(t.url)}"><div class="cl-rep-top"><span class="cl-rep-logo tri"><img src="${escapeHtml(t.logo)}" alt="تریبون"></span><div><h2>${escapeHtml(t.title)}</h2><p>${escapeHtml(t.text)}</p></div></div><span class="cl-rep-btn">${escapeHtml(t.cta)} <small>${escapeHtml(t.urlLabel||t.url)}</small></span></a>
+        <a class="cl-rep-card cl-bundle" href="https://t.me/${escapeHtml(tg)}"><div class="cl-rep-top"><span class="cl-rep-logo nam">${cfg.cover.logo?`<img src="${escapeHtml(cfg.cover.logo)}" alt="نمناک">`:`<b>ن</b>`}</span><div><h2>${escapeHtml(k.title)}</h2><p>${escapeHtml(k.text)}</p></div></div><span class="cl-rep-btn alt">${escapeHtml(k.cta)} <small>${escapeHtml(cfg.contact.telegram)}</small></span></a>
+      </div>`;})()}
       <div class="cl-card"><h2>مشخصات انتشار</h2><ul>${classicList(cfg.reportage.specs)}</ul></div>
     </div>${classicFooter(6,"reportage")}`;
 
@@ -120,7 +148,7 @@ function renderClassicAll(){
         <div class="cl-bn-name"><small>جایگاه</small><b>${escapeHtml(r.name)}</b></div>
         <div class="cl-bn-copy"><small>دسکتاپ</small><strong>${escapeHtml(r.desktop)}</strong></div>
         <div class="cl-bn-copy"><small>موبایل</small><strong>${escapeHtml(r.mobile)}</strong></div>
-        <div class="cl-bn-price"><small>ماهانه</small><b>${escapeHtml(r.price)}</b></div>
+        <div class="cl-bn-price"><small>ماهانه</small>${r.oldPrice?`<del>${escapeHtml(r.oldPrice)}</del>`:""}<b>${escapeHtml(r.price)}</b></div>
       </section>`).join("")}
     </div><div class="cl-note banner-note-classic">${escapeHtml(cfg.banners.note||"برای جزئیات جایگاه‌ها، ابعاد بنر و نوع نمایش، در تلگرام پیام بدهید.")}</div>${classicFooter(10,"banners")}`;
 
@@ -132,7 +160,7 @@ function renderClassicAll(){
         <div class="cl-bn-name"><small>جایگاه</small><b>${escapeHtml(r.name)}</b></div>
         <div class="cl-bn-copy"><small>دسکتاپ</small><strong>${escapeHtml(r.desktop)}</strong></div>
         <div class="cl-bn-copy"><small>موبایل</small><strong>${escapeHtml(r.mobile)}</strong></div>
-        <div class="cl-bn-price"><small>ماهانه</small><b>${escapeHtml(r.price)}</b></div>
+        <div class="cl-bn-price"><small>ماهانه</small>${r.oldPrice?`<del>${escapeHtml(r.oldPrice)}</del>`:""}<b>${escapeHtml(r.price)}</b></div>
       </section>`).join("")}
     </div><div class="cl-note banner-note-classic">${escapeHtml(cfg.banners.note||"برای جزئیات جایگاه‌ها، ابعاد بنر و نوع نمایش، در تلگرام پیام بدهید.")}</div>${classicFooter(11,"banners")}`;
 
@@ -150,7 +178,7 @@ function renderClassicAll(){
     <div class="quality-stamp">ارزان و بسیار باکیفیت</div>
     <div class="cl-push">
       <section><h2>${escapeHtml(cfg.push.lead)}</h2><ul>${classicList(cfg.push.items)}</ul></section>
-      <div><span>${escapeHtml(cfg.push.priceLabel)}</span><b>${escapeHtml(cfg.push.price)}</b></div>
+      <div><span>${escapeHtml(cfg.push.priceLabel)}</span>${cfg.push.oldPrice?`<del class="cl-push-old">${escapeHtml(cfg.push.oldPrice)}</del>`:""}<b>${escapeHtml(cfg.push.price)}</b></div>
     </div>${classicFooter(13,"push")}`;
 
   classicEls.packages.innerHTML=`
