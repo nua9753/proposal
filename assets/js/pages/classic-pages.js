@@ -43,13 +43,9 @@ function renderClassicAll(){
     const paras=String(cfg.about.body||"").split(/\n+/).filter(Boolean);
     classicEls.about.innerHTML=`
     ${classicHeader(cfg.about.eyebrow,cfg.about.title)}
-    <div class="cl-about2">
-      <div class="ab-text">
-        <span class="ab-quote">”</span>
-        ${paras.map((p,i)=>`<p class="${i===0?"lead":""}">${escapeHtml(p)}</p>`).join("")}
-        <i class="ab-line"></i>
-      </div>
-      <div class="ab-facts">${(cfg.about.facts||[]).map((f,i)=>`<div class="ab-fact${i===2?" hl":""}"><em>${toFa(String(i+1).padStart(2,"0"))}</em><b>${escapeHtml(f.n)}</b><span>${escapeHtml(f.d)}</span></div>`).join("")}</div>
+    <div class="cl-about3">
+      <div class="ab-text">${paras.map(p=>`<p>${escapeHtml(p)}</p>`).join("")}</div>
+      <div class="ab-list">${(cfg.about.facts||[]).map(f=>`<div><b>${escapeHtml(f.n)}</b><span>${escapeHtml(f.d)}</span></div>`).join("")}</div>
     </div>${classicFooter(2,"about")}`;
   } else
   classicEls.about.innerHTML=`
@@ -60,13 +56,13 @@ function renderClassicAll(){
     </div>${classicFooter(2,"about")}`;
 
   if(cfg.stats.simple){
-    const f=Math.max(0,Math.min(100,+cfg.stats.female||0)),dr=Math.max(0,Math.min(100,+cfg.site.dr||0)),da=Math.max(0,Math.min(100,+cfg.site.da||0));
+    const f=Math.max(0,Math.min(100,+cfg.stats.female||0));
     classicEls.stats.innerHTML=`
     ${classicHeader(cfg.stats.eyebrow,cfg.stats.title)}
-    <div class="cl-site3">
-      <section class="s3 s3-pv"><span class="s3-k">${escapeHtml(cfg.site.pvLabel)}</span><b>${escapeHtml(cfg.site.pv)}</b><em>هر ماه در نمناک</em>${(()=>{const t=(cfg.site.pvTrend||[]).map(Number).filter(x=>x>0),mx=Math.max(...t,1);return t.length?`<i class="s3-spark">${t.map(v=>`<s style="height:${Math.round(v/mx*100)}%"></s>`).join("")}</i>`:"";})()}</section>
-      <section class="s3 s3-g"><span class="s3-k">ترکیب جنسیتی مخاطبان</span><div class="s3-donut" style="--p:${f}"><div><b>${toFa(f)}٪</b><em>${escapeHtml(cfg.stats.flabel)}</em></div></div><div class="s3-legend"><span><i class="f"></i>${escapeHtml(cfg.stats.flabel)} ${toFa(f)}٪</span><span><i class="m"></i>${escapeHtml(cfg.stats.mlabel)} ${toFa(100-f)}٪</span></div></section>
-      <section class="s3 s3-a"><span class="s3-k">اعتبار دامنه</span><div class="s3-rings"><div class="s3-ring" style="--p:${dr}"><div><b>${toFa(cfg.site.dr)}</b><em>${escapeHtml(cfg.site.drLabel)}</em></div></div><div class="s3-ring alt" style="--p:${da}"><div><b>${toFa(cfg.site.da)}</b><em>${escapeHtml(cfg.site.daLabel)}</em></div></div></div><p>Domain Rating · Domain Authority</p></section>
+    <div class="cl-site4">
+      <section><span>${escapeHtml(cfg.site.pvLabel)}</span><b>${escapeHtml(cfg.site.pv)}</b><em>میانگین بازدید صفحه در هر ماه</em></section>
+      <section><span>ترکیب جنسیتی مخاطبان</span><b>${toFa(f)}٪ <small>${escapeHtml(cfg.stats.flabel)}</small></b><em>${toFa(100-f)}٪ ${escapeHtml(cfg.stats.mlabel)}</em></section>
+      <section><span>اعتبار دامنه</span><b>${toFa(cfg.site.dr)} <small>${escapeHtml(cfg.site.drLabel)}</small></b><em>${toFa(cfg.site.da)} ${escapeHtml(cfg.site.daLabel)}</em></section>
     </div>${classicFooter(3,"stats")}`;
   } else
   classicEls.stats.innerHTML=`

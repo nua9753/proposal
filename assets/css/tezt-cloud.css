@@ -1163,3 +1163,18 @@
   .cl-site3 .s3-donut{width:136px;height:136px}.cl-site3 .s3-donut>div{width:94px;height:94px}
   .cl-about2 .ab-fact b{font-size:20px;white-space:nowrap}
   .cl-site3 .s3-a p{white-space:nowrap;font-size:9px}
+
+  /* round 8: restrained site-info and about */
+  .classic-stats .cl-site4{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:1px solid #d8dde2;border-bottom:1px solid #d8dde2}
+  .cl-site4 section{padding:34px 22px 36px;border-inline-start:1px solid #d8dde2}
+  .cl-site4 section:first-child{border-inline-start:0;padding-inline-start:4px}
+  .cl-site4 span{display:block;font-size:12px;font-weight:800;color:#697782;margin-bottom:14px}
+  .cl-site4 b{display:block;font-size:40px;line-height:1.15;font-weight:900;color:#0b7b7b;white-space:nowrap}
+  .cl-site4 b small{font-size:15px;font-weight:800;color:#17212a}
+  .cl-site4 em{display:block;font-style:normal;font-size:13px;font-weight:700;color:#3a454e;margin-top:10px}
+  .classic-about .cl-about3{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:start;margin-top:6px}
+  .cl-about3 .ab-text p{margin:0 0 14px;font-size:13px;line-height:2.05;color:#2b333a;text-align:justify}
+  .cl-about3 .ab-list{border-top:1px solid #d8dde2}
+  .cl-about3 .ab-list div{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:13px 2px;border-bottom:1px solid #d8dde2}
+  .cl-about3 .ab-list b{font-size:20px;font-weight:900;color:#0b7b7b;white-space:nowrap}
+  .cl-about3 .ab-list span{font-size:12px;color:#52606b;font-weight:700;text-align:left}
