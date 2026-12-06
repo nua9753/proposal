@@ -1192,3 +1192,6 @@
   .classic-cover .cl-band span:last-child{font-weight:600;opacity:.9}
 
   .cl-bn-price del{display:block;color:#8b98a3;font-size:10px;text-decoration-color:#c95b5b;line-height:1.2}
+
+  .cl-push-old{display:block;color:#8b98a3;font-size:12px;text-decoration-color:#c95b5b;margin-top:6px}
+  .cl-bn-price del{font-size:11.5px;margin-bottom:1px}

@@ -902,14 +902,15 @@ function applyTheme(){
         migratedAbout=true;
       }
       if(KEY==="tezt-cloud-proposal-v1"){
-        if(cfg.site.pv==="۱۲٫۵ میلیون"||cfg.site.pv==="۳۰ میلیون"){cfg.site.pv=DEFAULTS.site.pv;migratedAbout=true;}
+        if(["۱۲٫۵ میلیون","۳۰ میلیون","۴۱ میلیون"].includes(cfg.site.pv)){cfg.site.pv=DEFAULTS.site.pv;migratedAbout=true;}
+        if(cfg.push.priceLabel==="هزینه ارسال پوش نوتیفیکیشن برای ۴.۵ میلیون کاربر نمناک"){cfg.push.priceLabel=DEFAULTS.push.priceLabel;migratedAbout=true;}
         if(+cfg.site.da===68){cfg.site.da=DEFAULTS.site.da;migratedAbout=true;}
         if(+cfg.stats.female===62){cfg.stats.female=DEFAULTS.stats.female;migratedAbout=true;}
         if(cfg.cover.date==="تابستان ۱۴۰۵"){cfg.cover.date=DEFAULTS.cover.date;migratedAbout=true;}
         if(cfg.cover.subtitle==="باهم بیاید بسازیم روزها رو"){cfg.cover.subtitle=DEFAULTS.cover.subtitle;migratedAbout=true;}
-        if(String(cfg.about.body||"").includes("بیش از ۳۰ میلیون بازدید ماهانه")){cfg.about.body=cfg.about.body.replace("بیش از ۳۰ میلیون بازدید ماهانه","بیش از ۴۰ میلیون بازدید ماهانه");migratedAbout=true;}
-        if(String(cfg.about.body||"").includes("بیش از ۳۵ میلیون بازدید ماهانه")){cfg.about.body=cfg.about.body.replace("بیش از ۳۵ میلیون بازدید ماهانه","بیش از ۴۰ میلیون بازدید ماهانه");migratedAbout=true;}
-        (cfg.about.facts||[]).forEach(f=>{if(f&&(f.n==="+٣٥ میلیون"||f.n==="+۳۵ میلیون"||f.n==="+۳۰ میلیون")){f.n="+۴۰ میلیون";migratedAbout=true;}});
+        if(/بیش از (۳۰|۴۰) میلیون بازدید ماهانه/.test(String(cfg.about.body||""))){cfg.about.body=cfg.about.body.replace(/بیش از (۳۰|۴۰) میلیون بازدید ماهانه/,"بیش از ۳۵ میلیون بازدید ماهانه");migratedAbout=true;}
+        
+        (cfg.about.facts||[]).forEach(f=>{if(f&&["+٣٥ میلیون","+۳۰ میلیون","+۴۰ میلیون"].includes(f.n)){f.n="+۳۵ میلیون";migratedAbout=true;}});
       }
       cfg.services.groups=(d.services&&d.services.groups)||clone(DEFAULTS.services.groups);
       const migratedRates=applyCurrentRateCard(d.rateCardVersion);

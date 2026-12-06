@@ -178,7 +178,7 @@ function renderClassicAll(){
     <div class="quality-stamp">ارزان و بسیار باکیفیت</div>
     <div class="cl-push">
       <section><h2>${escapeHtml(cfg.push.lead)}</h2><ul>${classicList(cfg.push.items)}</ul></section>
-      <div><span>${escapeHtml(cfg.push.priceLabel)}</span><b>${escapeHtml(cfg.push.price)}</b></div>
+      <div><span>${escapeHtml(cfg.push.priceLabel)}</span>${cfg.push.oldPrice?`<del class="cl-push-old">${escapeHtml(cfg.push.oldPrice)}</del>`:""}<b>${escapeHtml(cfg.push.price)}</b></div>
     </div>${classicFooter(13,"push")}`;
 
   classicEls.packages.innerHTML=`
