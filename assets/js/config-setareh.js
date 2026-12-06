@@ -8,28 +8,28 @@ const THEMES={
   };
   const DEFAULTS={
     theme:"star", accent:null, rateCardVersion:"setareh-rates-2026-12-06-v1",
-    layoutVersion:"2026-12-06-setareh-v2", pageOrder:["cover","about","stats","services","reportage","backlinks","adPlaces","banners","banners2","push","contact","linkIntro","packages"],
+    layoutVersion:"2026-12-06-setareh-v3", pageOrder:["cover","about","stats","services","reportage","backlinks","adPlaces","banners","banners2","push","contact","linkIntro","packages"],
     pageEnabled:{cover:true,about:true,stats:true,services:true,reportage:true,linkIntro:false,backlinks:true,adPlaces:true,banners:true,banners2:true,contact:true,push:true,packages:false},
     cover:{eyebrow:"پروپوزال همکاری",title:"ستاره",subtitle:"روشن‌ترین جایگاه برای برند شما",
       date:"پاییز ۱۴۰۵",tagline:"تبلیغات بنری · همسان · پوش نوتیفیکیشن · رپورتاژ",version:"نسخه ۱٫۰",showFooter:true,showFrame:true,showHalo:true,logo:"assets/img/setareh-logo.png",logoSize:138,logoBg:"#ffffff",titleScale:1},
     stats:{eyebrow:"ستاره در یک نگاه",title:"اطلاعات سایت",simple:true,showTotal:true,total:"ماهانه ٪٪۴٫۲ میلیون٪٪ کاربر یکتا",
       ageTitle:"توزیع سنی کاربران",cityTitle:"پراکندگی شهری",cityPresetVersion:"iran-populous-tehran-62",
-      female:71,flabel:"زن",mlabel:"مرد",
+      female:60,flabel:"زن",mlabel:"مرد",
       ages:[{l:"۱۸–۲۴",v:21},{l:"۲۵–۳۴",v:38},{l:"۳۵–۴۴",v:24},{l:"۴۵–۵۴",v:12},{l:"+۵۵",v:5}],
       cities:[{l:"تهران",v:62},{l:"مشهد",v:10},{l:"اصفهان",v:7},{l:"کرج",v:6},{l:"شیراز",v:5},{l:"تبریز",v:4},{l:"قم",v:3},{l:"اهواز",v:3}],
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۳ از ۱۴"},
     site:{eyebrow:"اعتبار و عملکرد",title:"آمار و اعتبار وبسایت",
       users:"۴٫۲ میلیون",usersLabel:"کاربر فعال ماهانه",
-      pv:"۱۲٫۵ میلیون",pvLabel:"بازدید صفحه ماهانه",
+      pv:"۱۰ میلیون",pvLabel:"بازدید صفحه ماهانه",
       articles:"۸۵٬۰۰۰+",articlesLabel:"مقاله منتشرشده",
-      dr:74,drLabel:"DR",da:66,daLabel:"DA",
+      dr:null,drLabel:"DR",da:66,daLabel:"DA",spam:"۲٪",spamLabel:"اسپم اسکور",
       mobile:78,mobileLabel:"موبایل",desktopLabel:"دسکتاپ",
       cats:[{l:"سبک زندگی",v:24},{l:"سلامت و پزشکی",v:21},{l:"آشپزی",v:18},{l:"زیبایی و مد",v:15},{l:"سرگرمی",v:12},{l:"گردشگری",v:10}],
       showUsers:false,
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۴ از ۱۴"},
     about:{eyebrow:"درباره ما",modern:true,title:"ستاره؛ پل مطمئن برندها به مخاطب فارسی‌زبان",
       body:"رسانه ستاره از سال ۱۳۹۳ فعالیت خود را در فضای وب فارسی آغاز کرده است و به‌عنوان یکی از ۲۰ سایت منتخب در این حوزه، جایگاه ویژه‌ای در میان مخاطبان فارسی‌زبان دارد.\nاین مجله اینترنتی با تولید محتوای متنوع و به‌روز در دسته‌بندی‌های مختلف از جمله دین و مذهب، آشپزی، آرایش و زیبایی، سرگرمی و دیگر موضوعات پرطرفدار، توانسته است جمعی بزرگ از مخاطبان همیشگی را جذب کند.",
-      facts:[{n:"۱۳۹۳",d:"سال آغاز فعالیت"},{n:"۱۲ سال",d:"فعالیت مستمر"},{n:"+۱۲ میلیون",d:"بازدید ماهانه"},{n:"۲۵ رسانه اول",d:"در میان پربازدیدهای وب فارسی"}],
+      facts:[{n:"۱۳۹۳",d:"سال آغاز فعالیت"},{n:"۱۲ سال",d:"فعالیت مستمر"},{n:"۱۰ میلیون",d:"بازدید ماهانه"},{n:"۲۵ رسانه اول",d:"در میان پربازدیدهای وب فارسی"}],
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۲ از ۱۴"},
     services:{eyebrow:"خدمات ما",title:"خدمات ستاره به کسب و کارها",rootLabel:"خدمات ستاره",
       note:"راهکارهای رسانه‌ای، محتوایی و تبلیغاتی برای اتصال برندها به مخاطبان هدف",simple:true,
@@ -57,9 +57,9 @@ const THEMES={
     backlinks:{eyebrow:"بک لینک‌ها",title:"تعرفه بک لینک‌ها",
       rows:[
         {code:"F",place:"سایدبار صفحات داخلی مرتبط",follow:"فالو",price:"7,500,000"},
-        {code:"J",place:"انتهای مطلب باکس بنفش رنگ",follow:"فالو",price:"18,000,000"},
-        {code:"J",place:"انتهای مطلب باکس بنفش رنگ",follow:"نوفالو",price:"12,000,000"},
-        {code:"K",place:"انتهای مطلب (عکس + متن)",follow:"فالو",price:"19,000,000"},
+        {code:"J",place:"انتهای مطلب باکس بنفش رنگ",follow:"فالو",price:"21,600,000"},
+        {code:"J",place:"انتهای مطلب باکس بنفش رنگ",follow:"نوفالو",price:"14,400,000"},
+        {code:"K",place:"انتهای مطلب (عکس + متن)",follow:"فالو",price:"22,800,000"},
         {code:"Promax",place:"لینک پرومکس",follow:"فالو",price:"تماس بگیرید"}
       ],
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۸ از ۱۴"},
@@ -71,13 +71,12 @@ const THEMES={
     banners:{eyebrow:"بنرها",title:"تعرفه بنرها",title2:"تعرفه همسان‌ها",
       note:"برای جزئیات جایگاه‌ها، ابعاد بنر و نوع نمایش، در تلگرام پیام بدهید.",
       rows:[
-        {name:"بنر A",desktop:"هدر تمام صفحات",mobile:"هدر تمام صفحات - استیکی",price:"99,000,000"},
-        {name:"بنر B",desktop:"هدر تمام صفحات",mobile:"هدر تمام صفحات",price:"77,000,000"},
-        {name:"بنر C",desktop:"سایدبار تمام صفحات",mobile:"صفحه بین ویژگی و همچنین بخوانید",price:"31,500,000"},
-        {name:"بنر E",desktop:"میان مطلب تمام صفحات",mobile:"میان مطلب تمام صفحات",price:"107,350,000"},
-        {name:"همسان H",desktop:"باکس مطالب پیشنهادی",mobile:"باکس مطالب پیشنهادی",price:"20,000,000"},
-        {name:"همسان G",desktop:"باکس ویژگی",mobile:"باکس ویژگی",price:"15,000,000"},
-        {name:"همسان I",desktop:"باکس همچنین بخوانید",mobile:"باکس همچنین بخوانید",price:"12,000,000"}
+        {name:"بنر A",desktop:"هدر تمام صفحات",mobile:"هدر تمام صفحات - استیکی",price:"118,800,000"},
+        {name:"بنر B",desktop:"هدر تمام صفحات",mobile:"هدر تمام صفحات",price:"84,700,000"},
+        {name:"بنر C",desktop:"سایدبار تمام صفحات",mobile:"صفحه بین ویژگی و همچنین بخوانید",price:"36,500,000"},
+        {name:"بنر E",desktop:"میان مطلب تمام صفحات",mobile:"میان مطلب تمام صفحات",price:"128,820,000"},
+        {name:"همسان G",desktop:"باکس ویژگی",mobile:"باکس ویژگی",price:"18,000,000"},
+        {name:"همسان I",desktop:"باکس همچنین بخوانید",mobile:"باکس همچنین بخوانید",price:"14,400,000"}
       ],
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۱۰ از ۱۴",fr2:"صفحه ۱۱ از ۱۴"},
     contact:{eyebrow:"اطلاعات ما",title:"راه‌های ارتباطی با ستاره",
@@ -88,7 +87,7 @@ const THEMES={
       lead:"نمایش مستقیم پیام تبلیغاتی از طریق ارسال نوتیفیکیشن روی موبایل یا مرورگر کاربران",
       items:["اطلاع‌رسانی سریع و مستقیم","مناسب برای کمپین‌های تخفیف و معرفی محصول","جذب فوری ترافیک"],
       priceLabel:"هزینه هر ارسال پوش نوتیفیکیشن برای کاربران ستاره",
-      price:"۵,۹۲۸,۰۰۰ تومان",
+      price:"۷,۷۰۶,۴۰۰ تومان",
       showFrame:true,showFooter:true,fl:"پروپوزال ستاره",fr:"صفحه ۱۳ از ۱۴"},
     packages:{eyebrow:"پیشنهاد همکاری",title:"پکیج‌های پیشنهادی تبلیغات و سئو",
       note:"برای دریافت پکیج اختصاصی متناسب با هدف کمپین، در تلگرام پیام بدهید.",
@@ -112,7 +111,7 @@ const THEMES={
 window.APP_ID="setareh-proposal";
 window.BACKUP_SCHEMA="setareh-proposal-backup-v1";
 window.BACKUP_PREFIX="setareh-proposal";
-const KEY="setareh-proposal-v2";
+const KEY="setareh-proposal-v3";
 const clone=o=>JSON.parse(JSON.stringify(o));
 let cfg=clone(DEFAULTS);
 const FA="۰۱۲۳۴۵۶۷۸۹"; const toFa=n=>String(n).replace(/[0-9]/g,d=>FA[d]);

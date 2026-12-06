@@ -63,7 +63,7 @@ function renderClassicAll(){
     <div class="cl-site4">
       <section><span>${escapeHtml(cfg.site.pvLabel)}</span><b>${escapeHtml(cfg.site.pv)}</b><em>میانگین بازدید صفحه در هر ماه</em></section>
       <section><span>ترکیب جنسیتی مخاطبان</span>${f>=50?`<b>${toFa(f)}٪ <small>${escapeHtml(cfg.stats.flabel)}</small></b><em>${toFa(100-f)}٪ ${escapeHtml(cfg.stats.mlabel)}</em>`:`<b>${toFa(100-f)}٪ <small>${escapeHtml(cfg.stats.mlabel)}</small></b><em>${toFa(f)}٪ ${escapeHtml(cfg.stats.flabel)}</em>`}</section>
-      <section><span>اعتبار دامنه</span><b>${toFa(cfg.site.dr)} <small>${escapeHtml(cfg.site.drLabel)}</small></b><em>${toFa(cfg.site.da)} ${escapeHtml(cfg.site.daLabel)}</em></section>
+      <section><span>اعتبار دامنه</span>${cfg.site.dr?`<b>${toFa(cfg.site.dr)} <small>${escapeHtml(cfg.site.drLabel)}</small></b><em>${toFa(cfg.site.da)} ${escapeHtml(cfg.site.daLabel)}</em>`:`<b>${toFa(cfg.site.da)} <small>${escapeHtml(cfg.site.daLabel)}</small></b><em>${cfg.site.spam?`${escapeHtml(cfg.site.spamLabel||"")} ${escapeHtml(cfg.site.spam)}`:""}</em>`}</section>
     </div>${classicFooter(3,"stats")}`;
   } else
   classicEls.stats.innerHTML=`
