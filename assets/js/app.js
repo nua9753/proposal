@@ -901,9 +901,11 @@ function applyTheme(){
         migratedAbout=true;
       }
       if(KEY==="tezt-cloud-proposal-v1"){
-        if(cfg.site.pv==="۱۲٫۵ میلیون"){cfg.site.pv=DEFAULTS.site.pv;migratedAbout=true;}
-        if(String(cfg.about.body||"").includes("بیش از ۳۵ میلیون بازدید ماهانه")){cfg.about.body=cfg.about.body.replace("بیش از ۳۵ میلیون بازدید ماهانه","بیش از ۳۰ میلیون بازدید ماهانه");migratedAbout=true;}
-        (cfg.about.facts||[]).forEach(f=>{if(f&&(f.n==="+٣٥ میلیون"||f.n==="+۳۵ میلیون")){f.n="+۳۰ میلیون";migratedAbout=true;}});
+        if(cfg.site.pv==="۱۲٫۵ میلیون"||cfg.site.pv==="۳۰ میلیون"){cfg.site.pv=DEFAULTS.site.pv;migratedAbout=true;}
+        if(+cfg.site.da===68){cfg.site.da=DEFAULTS.site.da;migratedAbout=true;}
+        if(String(cfg.about.body||"").includes("بیش از ۳۰ میلیون بازدید ماهانه")){cfg.about.body=cfg.about.body.replace("بیش از ۳۰ میلیون بازدید ماهانه","بیش از ۴۰ میلیون بازدید ماهانه");migratedAbout=true;}
+        if(String(cfg.about.body||"").includes("بیش از ۳۵ میلیون بازدید ماهانه")){cfg.about.body=cfg.about.body.replace("بیش از ۳۵ میلیون بازدید ماهانه","بیش از ۴۰ میلیون بازدید ماهانه");migratedAbout=true;}
+        (cfg.about.facts||[]).forEach(f=>{if(f&&(f.n==="+٣٥ میلیون"||f.n==="+۳۵ میلیون"||f.n==="+۳۰ میلیون")){f.n="+۴۰ میلیون";migratedAbout=true;}});
       }
       cfg.services.groups=(d.services&&d.services.groups)||clone(DEFAULTS.services.groups);
       const migratedRates=applyCurrentRateCard(d.rateCardVersion);

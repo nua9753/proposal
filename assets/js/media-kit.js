@@ -4,7 +4,7 @@
   const STORAGE_KEY="media-kit-proposal-v1";
   const PAGE_W=679, PAGE_H=480;
   const PAGE_NAMES={cover:"کاور",placement:"جایگاه پیشنهادی",stats:"چرا نمناک",packages:"پکیج‌ها",bonuses:"افزونه‌های کمپین",closing:"شروع همکاری"};
-  const APPROACH_VERSION="media-kit-outreach-v12";
+  const APPROACH_VERSION="media-kit-outreach-v13";
   let needsApproachUpgrade=false;
   const DEFAULTS={
     approach:{mode:"competitor",source:"رسانه فعلی",contentVersion:APPROACH_VERSION},
@@ -44,7 +44,7 @@
       metrics:[
         {value:"۴٫۲ میلیون",label:"کاربر فعال در ماه"},
         {value:"۷۸٪ موبایل",label:"سهم تجربه در موبایل"},
-        {value:"۳۰ میلیون",label:"صفحه دیده‌شده در ماه"},
+        {value:"۴۱ میلیون",label:"صفحه دیده‌شده در ماه"},
         {value:"واقعی و ارگانیک",label:"ورودی کاربران از جست‌وجو"}
       ],
       note:"منبع آمار مخاطب، داده‌های به‌روز Analytics نمناک است. هدف Impression، Click و CTR پس از مشخص‌شدن بازه و سطح پوشش در برنامه نهایی اجرا ثبت می‌شود."
@@ -132,7 +132,7 @@
     Object.assign(state.cover,copy.cover);
     Object.assign(state.placement,copy.placement);
     Object.assign(state.stats,copy.stats);
-    if(state.stats.metrics&&state.stats.metrics[2]&&String(state.stats.metrics[2].value||"").match(/۹۰ میلیون|۱۲٫۵ میلیون/))state.stats.metrics[2].value="۳۰ میلیون";
+    if(state.stats.metrics&&state.stats.metrics[2]&&String(state.stats.metrics[2].value||"").match(/۹۰ میلیون|۱۲٫۵ میلیون|۳۰ میلیون/))state.stats.metrics[2].value="۴۱ میلیون";
     Object.assign(state.packages,copy.packages);
     Object.assign(state.bonuses,copy.bonuses);
     Object.assign(state.closing,copy.closing);
