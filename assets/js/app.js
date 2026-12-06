@@ -892,6 +892,11 @@ function applyTheme(){
       }
       cfg.banners.rows=(d.banners&&d.banners.rows)||clone(DEFAULTS.banners.rows);
       cfg.about.facts=(d.about&&d.about.facts)||clone(DEFAULTS.about.facts);
+      if(KEY==="tezt-cloud-proposal-v1"){
+        if(cfg.site.pv==="۱۲٫۵ میلیون"){cfg.site.pv=DEFAULTS.site.pv;migratedAbout=true;}
+        if(String(cfg.about.body||"").includes("بیش از ۳۵ میلیون بازدید ماهانه")){cfg.about.body=cfg.about.body.replace("بیش از ۳۵ میلیون بازدید ماهانه","بیش از ۳۰ میلیون بازدید ماهانه");migratedAbout=true;}
+        (cfg.about.facts||[]).forEach(f=>{if(f&&(f.n==="+٣٥ میلیون"||f.n==="+۳۵ میلیون")){f.n="+۳۰ میلیون";migratedAbout=true;}});
+      }
       cfg.services.groups=(d.services&&d.services.groups)||clone(DEFAULTS.services.groups);
       const migratedRates=applyCurrentRateCard(d.rateCardVersion);
       if(migratedRates||migratedAbout){await backupStored();await setStored(JSON.stringify(cfg));}
