@@ -148,7 +148,7 @@ function renderClassicAll(){
         <div class="cl-bn-name"><small>جایگاه</small><b>${escapeHtml(r.name)}</b></div>
         <div class="cl-bn-copy"><small>دسکتاپ</small><strong>${escapeHtml(r.desktop)}</strong></div>
         <div class="cl-bn-copy"><small>موبایل</small><strong>${escapeHtml(r.mobile)}</strong></div>
-        <div class="cl-bn-price"><small>ماهانه</small><b>${escapeHtml(r.price)}</b></div>
+        <div class="cl-bn-price"><small>ماهانه</small>${r.oldPrice?`<del>${escapeHtml(r.oldPrice)}</del>`:""}<b>${escapeHtml(r.price)}</b></div>
       </section>`).join("")}
     </div><div class="cl-note banner-note-classic">${escapeHtml(cfg.banners.note||"برای جزئیات جایگاه‌ها، ابعاد بنر و نوع نمایش، در تلگرام پیام بدهید.")}</div>${classicFooter(10,"banners")}`;
 
@@ -160,7 +160,7 @@ function renderClassicAll(){
         <div class="cl-bn-name"><small>جایگاه</small><b>${escapeHtml(r.name)}</b></div>
         <div class="cl-bn-copy"><small>دسکتاپ</small><strong>${escapeHtml(r.desktop)}</strong></div>
         <div class="cl-bn-copy"><small>موبایل</small><strong>${escapeHtml(r.mobile)}</strong></div>
-        <div class="cl-bn-price"><small>ماهانه</small><b>${escapeHtml(r.price)}</b></div>
+        <div class="cl-bn-price"><small>ماهانه</small>${r.oldPrice?`<del>${escapeHtml(r.oldPrice)}</del>`:""}<b>${escapeHtml(r.price)}</b></div>
       </section>`).join("")}
     </div><div class="cl-note banner-note-classic">${escapeHtml(cfg.banners.note||"برای جزئیات جایگاه‌ها، ابعاد بنر و نوع نمایش، در تلگرام پیام بدهید.")}</div>${classicFooter(11,"banners")}`;
 

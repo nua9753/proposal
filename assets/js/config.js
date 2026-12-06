@@ -6,10 +6,10 @@ const THEMES={
     ivory:{name:"عاجی ادیتوریال",bg1:"#F7F3EA",bg2:"#EFE9DB",bg3:"#F2EDE2",accent:"#8A6A2F",accentSoft:"#6b531f",text:"#1B1B17",muted:"#6B6457",frame:"rgba(138,106,47,.45)",halo:"rgba(138,106,47,.12)",sec:"#a8946a",sw:"linear-gradient(160deg,#F7F3EA,#EFE9DB)",dot:"#8A6A2F"},
   };
   const DEFAULTS={
-    theme:"brass", accent:null, rateCardVersion:"official-rates-2026-12-06-promax-call-no-H",
+    theme:"brass", accent:null, rateCardVersion:"official-rates-2026-12-06-v3-plus20",
     layoutVersion:"2026-12-06-site-info-v2", pageOrder:["cover","about","stats","services","reportage","backlinks","adPlaces","banners","banners2","push","contact","linkIntro","packages"],
     pageEnabled:{cover:true,about:true,stats:true,services:true,reportage:true,linkIntro:false,backlinks:true,adPlaces:true,banners:true,banners2:true,contact:true,push:true,packages:false},
-    cover:{eyebrow:"پروپوزال همکاری",title:"نمناک",subtitle:"باهم بیاید بسازیم روزها رو",
+    cover:{eyebrow:"پروپوزال همکاری",title:"نمناک",subtitle:"در مقابل چشمان میلیون‌ها نفر",
       date:"پاییز ۱۴۰۵",tagline:"تبلیغات بنری · همسان · پوش نوتیفیکیشن · رپورتاژ",version:"نسخه ۱٫۰",showFooter:true,showFrame:true,showHalo:true,logo:"assets/img/namnak-logo.png",logoSize:138,logoBg:"#ffffff",titleScale:1},
     stats:{eyebrow:"نمناک در یک نگاه",title:"اطلاعات سایت",simple:true,showTotal:true,total:"ماهانه ٪٪۴٫۲ میلیون٪٪ کاربر یکتا",
       ageTitle:"توزیع سنی کاربران",cityTitle:"پراکندگی شهری",cityPresetVersion:"iran-populous-tehran-62",
@@ -59,9 +59,9 @@ const THEMES={
       rows:[
         {code:"F",place:"سایدبار صفحات داخلی مرتبط",follow:"فالو",price:"14,250,000"},
         {code:"F",place:"سایدبار صفحه اصلی",follow:"فالو",price:"17,140,000"},
-        {code:"J",place:"انتهای مطلب باکس زرد رنگ",follow:"فالو",price:"21,600,000"},
-        {code:"J",place:"انتهای مطلب باکس زرد رنگ",follow:"نوفالو",price:"14,400,000"},
-        {code:"K",place:"انتهای مطلب (عکس + متن)",follow:"نوفالو",price:"18,000,000"},
+        {code:"J",place:"انتهای مطلب باکس زرد رنگ",follow:"فالو",price:"25,920,000"},
+        {code:"J",place:"انتهای مطلب باکس زرد رنگ",follow:"نوفالو",price:"17,280,000"},
+        {code:"K",place:"انتهای مطلب (عکس + متن)",follow:"نوفالو",price:"21,600,000"},
         {code:"Promax",place:"لینک پرومکس",follow:"فالو",price:"تماس بگیرید"}
       ],
       showFrame:true,showFooter:true,fl:"پروپوزال نمناک",fr:"صفحه ۸ از ۱۴"},
@@ -73,12 +73,12 @@ const THEMES={
     banners:{eyebrow:"بنرها",title:"تعرفه بنرها",title2:"تعرفه همسان‌ها",
       note:"برای جزئیات جایگاه‌ها، ابعاد بنر و نوع نمایش، در تلگرام پیام بدهید.",
       rows:[
-        {name:"بنر A",desktop:"هدر تمام صفحات",mobile:"هدر تمام صفحات - استیکی",price:"174,000,000"},
-        {name:"بنر B",desktop:"هدر تمام صفحات",mobile:"هدر تمام صفحات",price:"110,700,000"},
-        {name:"بنر C",desktop:"سایدبار تمام صفحات",mobile:"صفحه بین ویژگی و همچنین بخوانید",price:"61,500,000"},
-        {name:"بنر E",desktop:"میان مطلب تمام صفحات",mobile:"میان مطلب تمام صفحات",price:"174,000,000"},
-        {name:"همسان G",desktop:"باکس ویژگی",mobile:"باکس ویژگی",price:"55,000,000"},
-        {name:"همسان I",desktop:"باکس همچنین بخوانید",mobile:"باکس همچنین بخوانید",price:"16,500,000"}
+        {name:"بنر A",desktop:"هدر تمام صفحات",mobile:"هدر تمام صفحات - استیکی",price:"208,800,000"},
+        {name:"بنر B",desktop:"هدر تمام صفحات",mobile:"هدر تمام صفحات",price:"121,770,000"},
+        {name:"بنر C",desktop:"سایدبار تمام صفحات",mobile:"صفحه بین ویژگی و همچنین بخوانید",oldPrice:"70,000,000",price:"65,000,000"},
+        {name:"بنر E",desktop:"میان مطلب تمام صفحات",mobile:"میان مطلب تمام صفحات",price:"208,800,000"},
+        {name:"همسان G",desktop:"باکس ویژگی",mobile:"باکس ویژگی",price:"66,000,000"},
+        {name:"همسان I",desktop:"باکس همچنین بخوانید",mobile:"باکس همچنین بخوانید",price:"19,800,000"}
       ],
       showFrame:true,showFooter:true,fl:"پروپوزال نمناک",fr:"صفحه ۱۰ از ۱۴",fr2:"صفحه ۱۱ از ۱۴"},
     contact:{eyebrow:"اطلاعات ما",title:"راه‌های ارتباطی با نمناک",
@@ -89,7 +89,7 @@ const THEMES={
       lead:"نمایش مستقیم پیام تبلیغاتی از طریق ارسال نوتیفیکیشن روی موبایل یا مرورگر کاربران",
       items:["اطلاع‌رسانی سریع و مستقیم","مناسب برای کمپین‌های تخفیف و معرفی محصول","جذب فوری ترافیک"],
       priceLabel:"هزینه ارسال پوش نوتیفیکیشن برای ۴.۵ میلیون کاربر نمناک",
-      price:"۹,۷۰۰,۰۰۰ تومان",
+      price:"۱۱,۶۴۰,۰۰۰ تومان",
       showFrame:true,showFooter:true,fl:"پروپوزال نمناک",fr:"صفحه ۱۳ از ۱۴"},
     packages:{eyebrow:"پیشنهاد همکاری",title:"پکیج‌های پیشنهادی تبلیغات و سئو",
       note:"برای دریافت پکیج اختصاصی متناسب با هدف کمپین، در تلگرام پیام بدهید.",

@@ -1190,3 +1190,5 @@
   body:not(.setareh-proposal) .classic-cover:has(.cl-logo.has-img) .cl-cover p{font-size:15.5px;color:#3f4b55 !important;margin-top:12px}
   .classic-cover .cl-band{position:absolute;left:0;right:0;bottom:0;height:62px;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:3px 44px 0;color:#fff;font-size:12.5px;font-weight:800}
   .classic-cover .cl-band span:last-child{font-weight:600;opacity:.9}
+
+  .cl-bn-price del{display:block;color:#8b98a3;font-size:10px;text-decoration-color:#c95b5b;line-height:1.2}

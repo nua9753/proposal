@@ -906,6 +906,7 @@ function applyTheme(){
         if(+cfg.site.da===68){cfg.site.da=DEFAULTS.site.da;migratedAbout=true;}
         if(+cfg.stats.female===62){cfg.stats.female=DEFAULTS.stats.female;migratedAbout=true;}
         if(cfg.cover.date==="تابستان ۱۴۰۵"){cfg.cover.date=DEFAULTS.cover.date;migratedAbout=true;}
+        if(cfg.cover.subtitle==="باهم بیاید بسازیم روزها رو"){cfg.cover.subtitle=DEFAULTS.cover.subtitle;migratedAbout=true;}
         if(String(cfg.about.body||"").includes("بیش از ۳۰ میلیون بازدید ماهانه")){cfg.about.body=cfg.about.body.replace("بیش از ۳۰ میلیون بازدید ماهانه","بیش از ۴۰ میلیون بازدید ماهانه");migratedAbout=true;}
         if(String(cfg.about.body||"").includes("بیش از ۳۵ میلیون بازدید ماهانه")){cfg.about.body=cfg.about.body.replace("بیش از ۳۵ میلیون بازدید ماهانه","بیش از ۴۰ میلیون بازدید ماهانه");migratedAbout=true;}
         (cfg.about.facts||[]).forEach(f=>{if(f&&(f.n==="+٣٥ میلیون"||f.n==="+۳۵ میلیون"||f.n==="+۳۰ میلیون")){f.n="+۴۰ میلیون";migratedAbout=true;}});
